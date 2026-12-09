@@ -56,6 +56,7 @@ public:
     using CoreTaskArgs::add_scalars_i32;
     using CoreTaskArgs::allow_early_resolve;  // early-dispatch hint (getter)
     using CoreTaskArgs::copy_scalars_from;
+    using CoreTaskArgs::priority_hint;
     using CoreTaskArgs::set_allow_early_resolve;  // early-dispatch hint (setter)
     using CoreTaskArgs::set_task_timing_slot;     // selective task-timing slot (setter)
     using CoreTaskArgs::task_timing_slot;         // selective task-timing slot (getter)
