@@ -73,9 +73,11 @@ detect_silicon() {
     # stdout, so an emptiness test would never fire.
     local query output status chip npu
     # npu-smi -i takes the NPU/card ID; TASK_DEVICE is the task-submit logic
-    # ID, and the two differ on A2/A3 multi-chip hosts. Card 0 always exists
-    # on those hosts and suffices for arch detection, so A2/A3 query card 0
+    # ID, and the two differ on A2/A3 multi-chip hosts. A2/A3 prefer a visible
+    # physical card from topology, retaining card 0 only as a query fallback
     # while A5 (whose driver rejects -c) queries the allocated device.
+    # A2/A3 containers may expose only a nonzero physical card; prefer the
+    # first visible physical ID from the driver topology when available.
     local device=0
     if [ "$REQUESTED" = a5 ]; then
         device="${TASK_DEVICE:-0}"
@@ -84,6 +86,15 @@ detect_silicon() {
         if [[ ! "$device" =~ ^[0-9]+$ ]]; then
             echo "onboard-arch-precheck: invalid allocated device '$device'." >&2
             return 1
+        fi
+    fi
+    if [ "$REQUESTED" != a5 ]; then
+        local topology visible_device
+        if topology=$(npu-smi info -l 2>&1); then
+            visible_device=$(awk -F: '/NPU ID/ {gsub(/^[ \t]+|[ \t]+$/, "", $2); print $2; exit}' <<<"$topology")
+            if [[ "$visible_device" =~ ^[0-9]+$ ]]; then
+                device="$visible_device"
+            fi
         fi
     fi
     local queries=("npu-smi info -t board -i $device")

@@ -89,11 +89,12 @@ Pipeline:
 1. Query for `Chip Name` and, when reported, `NPU Name` (~600 ms, no ACL
    init or binding). A5 queries the first device in `TASK_DEVICE` (default `0`
    outside an allocation) via `npu-smi info -t board -i <device>`; its driver
-   rejects `-c`. A2/A3 query card `0` (`npu-smi info -t board -i 0 -c 0`,
-   then without `-c 0` if that fails): `npu-smi -i` takes the NPU/card ID
-   while `TASK_DEVICE` is the task-submit logic ID, and the two differ on
-   A2/A3 multi-chip hosts, so card `0` — which always exists and suffices for
-   arch detection — is queried instead. Outside an allocation, the script
+   rejects `-c`. A2/A3 use the first visible physical card from `npu-smi info -l`
+   (`npu-smi info -t board -i <card> -c 0`, then without `-c 0` if needed).
+   Card `0` is only the fallback when topology discovery has no usable ID;
+   containers can expose card `6` without exposing card `0`. `npu-smi -i` takes
+   the physical card ID, while `TASK_DEVICE` is the task-submit logic ID.
+   Outside an allocation, the script
    retains the `task-submit --run "…"` privilege retry where host policy
    permits it. Shared hosts must use the allocated-job example above.
    A call already inside a task allocation (`TASKQUEUE_INSIDE` is set) never
