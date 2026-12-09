@@ -40,6 +40,7 @@
 #include "data_type.h"
 #include "profiling_config.h"
 #include "submit_types.h"
+#include "task_priority_hint.h"
 #include "task_args.h"
 #include "tensor.h"
 #include "tensor_create_info.h"                   // runtime-only TensorCreateInfo + materialization helpers
@@ -282,6 +283,7 @@ struct Arg : TaskArgsTpl<TensorRef, uint64_t, MaxT, MaxS, TensorArgType> {
     bool has_error{false};
     const char *error_msg{nullptr};
     LaunchSpec launch_spec;  // SPMD launch parameters (block_num, etc.)
+    CoreTaskPriorityHint priority_hint{};
 
     // Early-dispatch hint (codegen-author set, off by default). When
     // true, the scheduler may stage this task on an idle core before its producer
@@ -325,6 +327,7 @@ struct Arg : TaskArgsTpl<TensorRef, uint64_t, MaxT, MaxS, TensorArgType> {
         explicit_dep_count_ = 0;
         explicit_dep_kinds_ = nullptr;
         allow_early_resolve_ = false;
+        priority_hint = CoreTaskPriorityHint{};
         predicate_ = CoreTaskPredicate{};
         task_timing_slot_ = TASK_TIMING_SLOT_NONE;
     }

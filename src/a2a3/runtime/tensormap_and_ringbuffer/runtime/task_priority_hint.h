@@ -1,0 +1,77 @@
+// Copyright (c) PyPTO Contributors.
+// Licensed under the CANN Open Software License Agreement Version 2.0.
+#pragma once
+#include <cstdint>
+
+struct CoreTaskPriorityHint {
+    uint16_t tail_lower{0};
+    uint16_t tail_upper{0};
+    uint8_t block_lower{0};
+    uint8_t block_upper{0};
+    uint8_t predecessor_delay{255};
+    uint8_t domain{0};
+
+    bool valid() const { return domain != 0 && tail_lower <= tail_upper && block_lower <= block_upper; }
+};
+static_assert(sizeof(CoreTaskPriorityHint) == 8, "priority hint must remain eight bytes");
+
+struct CorePriorityCandidate {
+    CoreTaskPriorityHint hint;
+    int32_t ordinal{0};
+    int32_t remaining{0};
+    uint8_t ring{0};
+    uint8_t lanes{0};
+    bool current{false};
+};
+
+inline int select_core_priority(
+    const CorePriorityCandidate *c, int count, int capacity, bool early, int reference_parallelism = 0
+) {
+    if (count < 2 || capacity <= 0 || !c[0].current || !c[0].hint.valid() || c[0].remaining <= 0) return 0;
+    const int limit = count < 8 ? count : 8;
+    int candidate_count = 0;
+    int total_remaining = 0;
+    for (; candidate_count < limit; ++candidate_count) {
+        const auto &v = c[candidate_count];
+        if (!v.current || !v.hint.valid() || v.remaining <= 0 || v.hint.domain != c[0].hint.domain ||
+            v.ring != c[0].ring || v.lanes != c[0].lanes || (early && v.hint.predecessor_delay == 255))
+            break;
+        total_remaining += v.remaining;
+    }
+    if (candidate_count < 2 || total_remaining <= capacity) return 0;
+    const int parallelism = reference_parallelism > 0 ? reference_parallelism : capacity;
+    uint32_t upper_prefix = 0;
+    uint32_t best_lower = 0;
+    int32_t oldest = c[0].ordinal;
+    uint8_t minimum_delay = 255;
+    int best = 0;
+    for (int i = 0; i < candidate_count; ++i) {
+        const auto &v = c[i];
+        const uint32_t waves = (static_cast<uint32_t>(v.remaining) + parallelism - 1) / parallelism;
+        const uint32_t lower = v.hint.tail_lower + waves * v.hint.block_lower;
+        const uint32_t upper = v.hint.tail_upper + waves * v.hint.block_upper;
+        const int64_t forward = static_cast<int64_t>(v.ordinal) - oldest;
+        if (i > 0 && lower > upper_prefix + 1 && lower > best_lower && forward <= 32 &&
+            (!early || v.hint.predecessor_delay <= minimum_delay)) {
+            best = i;
+            best_lower = lower;
+        }
+        if (upper > upper_prefix) upper_prefix = upper;
+        if (v.ordinal < oldest) oldest = v.ordinal;
+        if (v.hint.predecessor_delay < minimum_delay) minimum_delay = v.hint.predecessor_delay;
+    }
+    return best;
+}
+
+template <typename Entry, typename Identity>
+inline void promote_core_priority_entry(Entry *entries, Identity *identities, int selected) {
+    const Entry entry = entries[selected];
+    Identity identity{};
+    if (identities != nullptr) identity = identities[selected];
+    for (int i = selected; i > 0; --i) {
+        entries[i] = entries[i - 1];
+        if (identities != nullptr) identities[i] = identities[i - 1];
+    }
+    entries[0] = entry;
+    if (identities != nullptr) identities[0] = identity;
+}

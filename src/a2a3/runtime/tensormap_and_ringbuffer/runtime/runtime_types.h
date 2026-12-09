@@ -352,6 +352,7 @@ struct TaskPayload {
     // between the early-dispatch block and the 64B-aligned predicate, so the
     // payload layout is unchanged.
     int32_t fanin_wait_count{0};
+    CoreTaskPriorityHint priority_hint{};
     // The count dispatch_fanin must hit for this task to be an early-dispatch
     // candidate. Only producers linked onto a fanout_head ever bump
     // dispatch_fanin, so it can reach at most fanin_wait_count: a nonzero
@@ -413,6 +414,7 @@ struct TaskPayload {
      */
     void
     init(const CoreTaskArgs &args, TaskOutputTensors &result, TaskAllocResult &alloc_result, OutputLayout &layout) {
+        priority_hint = args.priority_hint;
         tensor_count = args.tensor_count();
         scalar_count = args.scalar_count();
 
@@ -450,6 +452,7 @@ struct TaskPayload {
 };
 
 // TaskPayload layout verification (offsetof requires complete type).
+static_assert(offsetof(TaskPayload, priority_hint) == 568, "priority hint occupies the explicit metadata tail");
 static_assert(offsetof(TaskPayload, fanin_spill_pool) == 16, "spill pool pointer layout drift");
 static_assert(offsetof(TaskPayload, fanin_inline_edges) == 24, "inline fanin array must follow spill metadata");
 static_assert(

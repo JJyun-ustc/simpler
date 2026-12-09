@@ -202,3 +202,7 @@ Newest first.
 
 - [A5 Host-initialized Binding lane fields](../zh-cn/design/a5-hbg-graph-task/rejected-optimizations.md#host-static-binding-fields) — +0.568% twelve-case AICore L0; withdrawn after receive-to-execution cost shifting was identified.
 - [Host-completed DONE notifications](../zh-cn/design/a5-hbg-graph-task/rejected-optimizations.md#host-completed-done-notifications): removing a notification can move remaining readers from SRAM to GM.
+
+## 2026-12 experiment addendum
+
+- [Static local priority on non-sync-start Shared](2026-12-static-priority-on-non-sync-shared.md) — early/partial/PENDING adaptation validated; default adoption deferred pending model/calibration integration.

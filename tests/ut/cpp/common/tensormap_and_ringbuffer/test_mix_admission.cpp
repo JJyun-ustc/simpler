@@ -185,6 +185,23 @@ protected:
     }
 };
 
+TEST_P(MixAdmission, UnplaceableTaskRemainsQueuedWithoutClaimingBlocks) {
+    const auto [clusters, mask, pending] = GetParam();
+    (void)clusters;
+    (void)mask;
+    ASSERT_TRUE(
+        MixAdmissionTestPeer::push_normal(scheduler->ready_queues[static_cast<int>(ResourceShape::MIX)], &slot, 0)
+    );
+    bool drain = false, progress = false, pushed = false;
+    const auto incompatible = pending ? CoreTracker::DispatchPhase::IDLE : CoreTracker::DispatchPhase::PENDING;
+    MixAdmissionTestPeer::dispatch(*context, incompatible, drain, progress, pushed, 0);
+    EXPECT_EQ(slot.next_block_idx.load(), 0);
+    EXPECT_EQ(scheduler->ready_queues[static_cast<int>(ResourceShape::MIX)].size(), 1);
+    EXPECT_FALSE(progress);
+    EXPECT_FALSE(pushed);
+    EXPECT_FALSE(drain);
+}
+
 TEST_P(MixAdmission, NormalSelectsEveryOwnedCluster) {
     ASSERT_TRUE(
         MixAdmissionTestPeer::push_normal(scheduler->ready_queues[static_cast<int>(ResourceShape::MIX)], &slot, 0)
