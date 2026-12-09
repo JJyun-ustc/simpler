@@ -1,0 +1,79 @@
+{
+  "version": "i5",
+  "branch": "i5-qwen-fast-20261209",
+  "tag": "i5",
+  "base_commit": "99233fbe78cd1833ef54de9c6997d4223250295b",
+  "original_results_directory": "/data/i-series/results/i2-qwen-fast-20261209-card5",
+  "archive_sha256": "e2d5c797f60de6ca8f76545143771576a12d710b300a533b59403f91fad42294",
+  "omitted_from_archive": [
+    "compute-artifacts/*.bin",
+    "build/selector-test",
+    "tmp/",
+    "__pycache__/"
+  ],
+  "measured_source_patch": "runtime-and-tests.patch inside evidence.tar.gz",
+  "publication_only_changes": [
+    "copyright headers",
+    "C++ formatting",
+    "experiment README links",
+    "evidence packaging"
+  ],
+  "result": "no benefit/regression versus native Shared",
+  "archive_parts": [
+    {
+      "file": "evidence.tar.gz.part000",
+      "sha256": "f6360eddfecd2483ef8ca017349531a94c2c45a2e407620f4d8b91958b4559ea",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part001",
+      "sha256": "64f3822342b46812c86f2fc0d747b6e0f8769f400408fca604543b5cd1d2bdfe",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part002",
+      "sha256": "55e587931a682688947343f2f3d074a18d5fbe468a478444ded9e5d9307d2ce7",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part003",
+      "sha256": "a9c1cc284fd664be2c913287916c0c4e9df540aebd8cf3464c4bea9f42480696",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part004",
+      "sha256": "8985f57e99cf6d6c93d6da0f231951aebaee947b1b6da3952dc5a187170e875b",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part005",
+      "sha256": "c2ca253471dc60f29e3b5fd58dc0f9f5c0c2a287a9074447908f1ee00429c1f8",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part006",
+      "sha256": "474ee7071b23b949af80f18a431ae0e98d580cec98e38dea458d096b833a56eb",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part007",
+      "sha256": "ba49b9a1ba5368a54c6c74da4325238e6e0ff24d712b387c54dce0bdba60749f",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part008",
+      "sha256": "538cfb435baa4e621d76d2cfbf3e72912432dd81550113a3c7bef45337c7f713",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part009",
+      "sha256": "8e88ba3496f1f047c4725796365dd624878568b60b7b11d335bb1f605109ccab",
+      "bytes": 716800
+    },
+    {
+      "file": "evidence.tar.gz.part010",
+      "sha256": "2b497c499561b74a9a41a1ea8abe741c7cee5ef2efbb38a3fa3e1adecf7dacd6",
+      "bytes": 611847
+    }
+  ]
+}

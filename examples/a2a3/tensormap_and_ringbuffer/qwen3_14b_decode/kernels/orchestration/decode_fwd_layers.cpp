@@ -19,6 +19,7 @@
 #include <stdio.h>
 
 #include "orchestration_api.h"
+#include "qwen_hints.h"
 
 extern "C" {
 
@@ -30,6 +31,7 @@ __attribute__((visibility("default"))) OrchestrationConfig aicpu_orchestration_c
 }
 
 __attribute__((visibility("default"))) void aicpu_orchestration_entry(const ChipTaskArgs &orch_args) {
+    uint32_t qwen_hint_index = 0;
     // External tensors
     const simpler::tmr::Tensor &ext_hidden_states = orch_args.tensor(0).ref();
     const simpler::tmr::Tensor &ext_input_rms_weight = orch_args.tensor(1).ref();
@@ -84,6 +86,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
         params_t0.add_scalar(pa_num_pages_i32);
         params_t0.launch_spec.set_block_num(1);
         params_t0.set_allow_early_resolve(true);
+        params_t0.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 0, -1, params_t0.launch_spec.block_num());
         TaskOutputTensors task_0_outs = rt_submit_aiv_task(0, params_t0);
         TaskId tiling_tid_inline0 = task_0_outs.task_id();
         TaskId pa_tiling_tid = tiling_tid_inline0;
@@ -103,6 +106,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                 params_t1.add_output(cur);
                 params_t1.add_input(ext_hidden_states);
                 params_t1.add_scalar(cb0);
+                params_t1.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 1, -1, params_t1.launch_spec.block_num());
                 TaskOutputTensors task_1_outs = rt_submit_aiv_task(1, params_t1);
                 TaskId ch_tid = task_1_outs.task_id();
                 prev_out_tid[0] = ch_tid;
@@ -129,6 +133,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
             uint32_t params_t2_deps_count = 0;
             if (_submit_deps_buf[0].is_valid()) params_t2_deps[params_t2_deps_count++] = _submit_deps_buf[0];
             params_t2.set_dependencies(params_t2_deps, params_t2_deps_count);
+            params_t2.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 2, -1, params_t2.launch_spec.block_num());
             TaskOutputTensors task_2_outs = rt_submit_aiv_task(2, params_t2);
             TaskId xgamma_tid = task_2_outs.task_id();
             prev_normed_tid[0] = xgamma_tid;
@@ -244,6 +249,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     CoreTaskArgs params_t3;
                     params_t3.add_input(attn_out_inline282);
                     params_t3.set_allow_early_resolve(true);
+                    params_t3.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 3, -1, params_t3.launch_spec.block_num());
                     TaskOutputTensors task_3_outs = rt_submit_aiv_task(3, params_t3);
                     TaskId attn_out_seed_tid_inline116 = task_3_outs.task_id();
                     TaskId _submit_deps_buf_inline42[2];
@@ -266,6 +272,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t4_deps[params_t4_deps_count++] = _submit_deps_buf_inline42[1];
                     params_t4.set_dependencies(params_t4_deps, params_t4_deps_count);
                     params_t4.set_allow_early_resolve(true);
+                    params_t4.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 4, -1, params_t4.launch_spec.block_num());
                     TaskOutputTensors task_4_outs = rt_submit_aiv_task(4, params_t4);
                     TaskId rms_tid_inline148 = task_4_outs.task_id();
 
@@ -273,6 +280,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     CoreTaskArgs params_t5;
                     params_t5.add_inout(q_proj_inline139);
                     params_t5.set_allow_early_resolve(true);
+                    params_t5.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 5, -1, params_t5.launch_spec.block_num());
                     TaskOutputTensors task_5_outs = rt_submit_aiv_task(5, params_t5);
                     TaskId q_seed_tid_inline162 = task_5_outs.task_id();
                     TaskId prev_normed_q_deps_inline105[2];
@@ -304,6 +312,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline182[1].is_valid())
                         params_t6_deps[params_t6_deps_count++] = _submit_deps_buf_inline182[1];
                     params_t6.set_dependencies(params_t6_deps, params_t6_deps_count);
+                    params_t6.priority_hint = qwen_profile_hint(qwen_hint_index++, 6, -1, -1, params_t6.launch_spec.block_num());
                     TaskOutputTensors task_6_outs = rt_submit_aic_task(6, params_t6);
                     TaskId q_proj_tid_inline183 = task_6_outs.task_id();
                     TaskId _submit_deps_buf_inline261[2];
@@ -325,6 +334,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline261[1].is_valid())
                         params_t7_deps[params_t7_deps_count++] = _submit_deps_buf_inline261[1];
                     params_t7.set_dependencies(params_t7_deps, params_t7_deps_count);
+                    params_t7.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 7, -1, params_t7.launch_spec.block_num());
                     TaskOutputTensors task_7_outs = rt_submit_aiv_task(7, params_t7);
                     TaskId kv_seed_tid_inline238 = task_7_outs.task_id();
                     TaskId _submit_deps_buf_inline267[2];
@@ -349,6 +359,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t8_deps[params_t8_deps_count++] = _submit_deps_buf_inline267[1];
                     params_t8.set_dependencies(params_t8_deps, params_t8_deps_count);
                     params_t8.set_allow_early_resolve(true);
+                    params_t8.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 8, -1, params_t8.launch_spec.block_num());
                     TaskOutputTensors task_8_outs = rt_submit_aiv_task(8, params_t8);
                     TaskId mlp_out_seed_tid_inline206 = task_8_outs.task_id();
 
@@ -364,6 +375,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     uint32_t params_t9_deps_count = 0;
                     params_t9_deps[params_t9_deps_count++] = kv_seed_tid_inline238;
                     params_t9.set_dependencies(params_t9_deps, params_t9_deps_count);
+                    params_t9.priority_hint = qwen_profile_hint(qwen_hint_index++, 9, -1, -1, params_t9.launch_spec.block_num());
                     TaskOutputTensors task_9_outs = rt_submit_aic_task(9, params_t9);
                     TaskId k_proj_tid_inline136 = task_9_outs.task_id();
 
@@ -379,6 +391,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     uint32_t params_t10_deps_count = 0;
                     params_t10_deps[params_t10_deps_count++] = kv_seed_tid_inline238;
                     params_t10.set_dependencies(params_t10_deps, params_t10_deps_count);
+                    params_t10.priority_hint = qwen_profile_hint(qwen_hint_index++, 10, -1, -1, params_t10.launch_spec.block_num());
                     TaskOutputTensors task_10_outs = rt_submit_aic_task(10, params_t10);
                     TaskId v_proj_tid_inline63 = task_10_outs.task_id();
                     uint32_t q_tnd_inline191_shapes[3] = {16, 40, 128};
@@ -422,6 +435,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     params_t11_deps[params_t11_deps_count++] = attn_out_seed_tid_inline116;
                     params_t11_deps[params_t11_deps_count++] = mlp_out_seed_tid_inline206;
                     params_t11.set_dependencies(params_t11_deps, params_t11_deps_count);
+                    params_t11.priority_hint = qwen_profile_hint(qwen_hint_index++, 11, 12, 12, params_t11.launch_spec.block_num());
                     TaskOutputTensors task_11_outs = rt_submit_task(mixed_11, params_t11);
                     const simpler::tmr::Tensor &attn_out_tnd_inline79__ssa_v1 = attn_out_tnd_inline79;
                     TaskId attn_done_tid_inline78 = task_11_outs.task_id();
@@ -486,6 +500,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         if (out_proj_dummy_inline257.is_valid())
                             params_t12_deps[params_t12_deps_count++] = out_proj_dummy_inline257;
                         params_t12.set_dependencies(params_t12_deps, params_t12_deps_count);
+                        params_t12.priority_hint = qwen_profile_hint(qwen_hint_index++, 13, -1, -1, params_t12.launch_spec.block_num());
                         TaskOutputTensors task_12_outs = rt_submit_aic_task(13, params_t12);
                         TaskId out_tid_inline141 = task_12_outs.task_id();
                         out_tids_inline271[out_idx_inline74] = out_tid_inline141;
@@ -503,6 +518,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     uint32_t params_t13_deps_count = 0;
                     params_t13_deps[params_t13_deps_count++] = attn_done_tid_inline78;
                     params_t13.set_dependencies(params_t13_deps, params_t13_deps_count);
+                    params_t13.priority_hint = qwen_profile_hint(qwen_hint_index++, 14, -1, -1, params_t13.launch_spec.block_num());
                     TaskOutputTensors task_13_outs = rt_submit_aic_task(14, params_t13);
                     TaskId out_proj_direct_tid_inline70 = task_13_outs.task_id();
                     out_tids_inline271[N_OUT_DIRECT_inline61] = out_proj_direct_tid_inline70;
@@ -588,6 +604,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t14_deps[params_t14_deps_count++] = _submit_deps_buf_inline165[9];
                     params_t14.set_dependencies(params_t14_deps, params_t14_deps_count);
                     params_t14.set_allow_early_resolve(true);
+                    params_t14.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 15, -1, params_t14.launch_spec.block_num());
                     TaskOutputTensors task_14_outs = rt_submit_aiv_task(15, params_t14);
                     TaskId cast_tid_k_inline76 = task_14_outs.task_id();
                     cast_tids_inline88[0] = cast_tid_k_inline76;
@@ -650,6 +667,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t15_deps[params_t15_deps_count++] = _submit_deps_buf_inline165__ssa_v1[9];
                     params_t15.set_dependencies(params_t15_deps, params_t15_deps_count);
                     params_t15.set_allow_early_resolve(true);
+                    params_t15.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 16, -1, params_t15.launch_spec.block_num());
                     TaskOutputTensors task_15_outs = rt_submit_aiv_task(16, params_t15);
                     TaskId cast_tid_k_inline76__ssa_v1 = task_15_outs.task_id();
                     cast_tids_inline88[1] = cast_tid_k_inline76__ssa_v1;
@@ -712,6 +730,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t16_deps[params_t16_deps_count++] = _submit_deps_buf_inline165__ssa_v2[9];
                     params_t16.set_dependencies(params_t16_deps, params_t16_deps_count);
                     params_t16.set_allow_early_resolve(true);
+                    params_t16.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 17, -1, params_t16.launch_spec.block_num());
                     TaskOutputTensors task_16_outs = rt_submit_aiv_task(17, params_t16);
                     TaskId cast_tid_k_inline76__ssa_v2 = task_16_outs.task_id();
                     cast_tids_inline88[2] = cast_tid_k_inline76__ssa_v2;
@@ -774,6 +793,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t17_deps[params_t17_deps_count++] = _submit_deps_buf_inline165__ssa_v3[9];
                     params_t17.set_dependencies(params_t17_deps, params_t17_deps_count);
                     params_t17.set_allow_early_resolve(true);
+                    params_t17.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 18, -1, params_t17.launch_spec.block_num());
                     TaskOutputTensors task_17_outs = rt_submit_aiv_task(18, params_t17);
                     TaskId cast_tid_k_inline76__ssa_v3 = task_17_outs.task_id();
                     cast_tids_inline88[3] = cast_tid_k_inline76__ssa_v3;
@@ -836,6 +856,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         params_t18_deps[params_t18_deps_count++] = _submit_deps_buf_inline165__ssa_v4[9];
                     params_t18.set_dependencies(params_t18_deps, params_t18_deps_count);
                     params_t18.set_allow_early_resolve(true);
+                    params_t18.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 19, -1, params_t18.launch_spec.block_num());
                     TaskOutputTensors task_18_outs = rt_submit_aiv_task(19, params_t18);
                     TaskId cast_tid_k_inline76__ssa_v4 = task_18_outs.task_id();
                     cast_tids_inline88[4] = cast_tid_k_inline76__ssa_v4;
@@ -948,6 +969,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (out_tids_inline271[49].is_valid())
                         params_t19_deps[params_t19_deps_count++] = out_tids_inline271[49];
                     params_t19.set_dependencies(params_t19_deps, params_t19_deps_count);
+                    params_t19.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 20, -1, params_t19.launch_spec.block_num());
                     TaskOutputTensors task_19_outs = rt_submit_aiv_task(20, params_t19);
                     TaskId reduce_tid_inline226 = task_19_outs.task_id();
                     int64_t gu_k0_inline131 = 0;
@@ -1016,6 +1038,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline237[0].is_valid())
                         params_t20_deps[params_t20_deps_count++] = _submit_deps_buf_inline237[0];
                     params_t20.set_dependencies(params_t20_deps, params_t20_deps_count);
+                    params_t20.priority_hint = qwen_profile_hint(qwen_hint_index++, 21, -1, -1, params_t20.launch_spec.block_num());
                     TaskOutputTensors task_20_outs = rt_submit_aic_task(21, params_t20);
                     TaskId gate_spmd_tid_inline245 = task_20_outs.task_id();
                     gate_tids_inline56[0] = gate_spmd_tid_inline245;
@@ -1043,6 +1066,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline260[0].is_valid())
                         params_t21_deps[params_t21_deps_count++] = _submit_deps_buf_inline260[0];
                     params_t21.set_dependencies(params_t21_deps, params_t21_deps_count);
+                    params_t21.priority_hint = qwen_profile_hint(qwen_hint_index++, 22, -1, -1, params_t21.launch_spec.block_num());
                     TaskOutputTensors task_21_outs = rt_submit_aic_task(22, params_t21);
                     TaskId up_spmd_tid_inline264 = task_21_outs.task_id();
                     up_tids_inline310[0] = up_spmd_tid_inline264;
@@ -1117,6 +1141,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline237__ssa_v1[0].is_valid())
                         params_t22_deps[params_t22_deps_count++] = _submit_deps_buf_inline237__ssa_v1[0];
                     params_t22.set_dependencies(params_t22_deps, params_t22_deps_count);
+                    params_t22.priority_hint = qwen_profile_hint(qwen_hint_index++, 23, -1, -1, params_t22.launch_spec.block_num());
                     TaskOutputTensors task_22_outs = rt_submit_aic_task(23, params_t22);
                     TaskId gate_spmd_tid_inline245__ssa_v1 = task_22_outs.task_id();
                     gate_tids_inline56[1] = gate_spmd_tid_inline245__ssa_v1;
@@ -1144,6 +1169,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline260__ssa_v1[0].is_valid())
                         params_t23_deps[params_t23_deps_count++] = _submit_deps_buf_inline260__ssa_v1[0];
                     params_t23.set_dependencies(params_t23_deps, params_t23_deps_count);
+                    params_t23.priority_hint = qwen_profile_hint(qwen_hint_index++, 24, -1, -1, params_t23.launch_spec.block_num());
                     TaskOutputTensors task_23_outs = rt_submit_aic_task(24, params_t23);
                     TaskId up_spmd_tid_inline264__ssa_v1 = task_23_outs.task_id();
                     up_tids_inline310[1] = up_spmd_tid_inline264__ssa_v1;
@@ -1218,6 +1244,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline237__ssa_v2[0].is_valid())
                         params_t24_deps[params_t24_deps_count++] = _submit_deps_buf_inline237__ssa_v2[0];
                     params_t24.set_dependencies(params_t24_deps, params_t24_deps_count);
+                    params_t24.priority_hint = qwen_profile_hint(qwen_hint_index++, 25, -1, -1, params_t24.launch_spec.block_num());
                     TaskOutputTensors task_24_outs = rt_submit_aic_task(25, params_t24);
                     TaskId gate_spmd_tid_inline245__ssa_v2 = task_24_outs.task_id();
                     gate_tids_inline56[2] = gate_spmd_tid_inline245__ssa_v2;
@@ -1245,6 +1272,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline260__ssa_v2[0].is_valid())
                         params_t25_deps[params_t25_deps_count++] = _submit_deps_buf_inline260__ssa_v2[0];
                     params_t25.set_dependencies(params_t25_deps, params_t25_deps_count);
+                    params_t25.priority_hint = qwen_profile_hint(qwen_hint_index++, 26, -1, -1, params_t25.launch_spec.block_num());
                     TaskOutputTensors task_25_outs = rt_submit_aic_task(26, params_t25);
                     TaskId up_spmd_tid_inline264__ssa_v2 = task_25_outs.task_id();
                     up_tids_inline310[2] = up_spmd_tid_inline264__ssa_v2;
@@ -1319,6 +1347,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline237__ssa_v3[0].is_valid())
                         params_t26_deps[params_t26_deps_count++] = _submit_deps_buf_inline237__ssa_v3[0];
                     params_t26.set_dependencies(params_t26_deps, params_t26_deps_count);
+                    params_t26.priority_hint = qwen_profile_hint(qwen_hint_index++, 27, -1, -1, params_t26.launch_spec.block_num());
                     TaskOutputTensors task_26_outs = rt_submit_aic_task(27, params_t26);
                     TaskId gate_spmd_tid_inline245__ssa_v3 = task_26_outs.task_id();
                     gate_tids_inline56[3] = gate_spmd_tid_inline245__ssa_v3;
@@ -1346,6 +1375,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline260__ssa_v3[0].is_valid())
                         params_t27_deps[params_t27_deps_count++] = _submit_deps_buf_inline260__ssa_v3[0];
                     params_t27.set_dependencies(params_t27_deps, params_t27_deps_count);
+                    params_t27.priority_hint = qwen_profile_hint(qwen_hint_index++, 28, -1, -1, params_t27.launch_spec.block_num());
                     TaskOutputTensors task_27_outs = rt_submit_aic_task(28, params_t27);
                     TaskId up_spmd_tid_inline264__ssa_v3 = task_27_outs.task_id();
                     up_tids_inline310[3] = up_spmd_tid_inline264__ssa_v3;
@@ -1420,6 +1450,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline237__ssa_v4[0].is_valid())
                         params_t28_deps[params_t28_deps_count++] = _submit_deps_buf_inline237__ssa_v4[0];
                     params_t28.set_dependencies(params_t28_deps, params_t28_deps_count);
+                    params_t28.priority_hint = qwen_profile_hint(qwen_hint_index++, 29, -1, -1, params_t28.launch_spec.block_num());
                     TaskOutputTensors task_28_outs = rt_submit_aic_task(29, params_t28);
                     TaskId gate_spmd_tid_inline245__ssa_v4 = task_28_outs.task_id();
                     gate_tids_inline56[4] = gate_spmd_tid_inline245__ssa_v4;
@@ -1447,6 +1478,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                     if (_submit_deps_buf_inline260__ssa_v4[0].is_valid())
                         params_t29_deps[params_t29_deps_count++] = _submit_deps_buf_inline260__ssa_v4[0];
                     params_t29.set_dependencies(params_t29_deps, params_t29_deps_count);
+                    params_t29.priority_hint = qwen_profile_hint(qwen_hint_index++, 30, -1, -1, params_t29.launch_spec.block_num());
                     TaskOutputTensors task_29_outs = rt_submit_aic_task(30, params_t29);
                     TaskId up_spmd_tid_inline264__ssa_v4 = task_29_outs.task_id();
                     up_tids_inline310[4] = up_spmd_tid_inline264__ssa_v4;
@@ -1478,6 +1510,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                             if (_submit_deps_buf_inline102[0].is_valid())
                                 params_t30_deps[params_t30_deps_count++] = _submit_deps_buf_inline102[0];
                             params_t30.set_dependencies(params_t30_deps, params_t30_deps_count);
+                            params_t30.priority_hint = qwen_profile_hint(qwen_hint_index++, 31, -1, -1, params_t30.launch_spec.block_num());
                             TaskOutputTensors task_30_outs = rt_submit_aic_task(31, params_t30);
                             TaskId gate_tid_inline277 = task_30_outs.task_id();
                             gate_tids_inline56[((n_out_inline275 * 5) + k_split_inline276)] = gate_tid_inline277;
@@ -1500,6 +1533,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                             if (_submit_deps_buf_inline246[0].is_valid())
                                 params_t31_deps[params_t31_deps_count++] = _submit_deps_buf_inline246[0];
                             params_t31.set_dependencies(params_t31_deps, params_t31_deps_count);
+                            params_t31.priority_hint = qwen_profile_hint(qwen_hint_index++, 32, -1, -1, params_t31.launch_spec.block_num());
                             TaskOutputTensors task_31_outs = rt_submit_aic_task(32, params_t31);
                             TaskId up_tid_inline290 = task_31_outs.task_id();
                             up_tids_inline310[((n_out_inline275 * 5) + k_split_inline276)] = up_tid_inline290;
@@ -1564,6 +1598,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                         if (_submit_deps_buf_inline167[10].is_valid())
                             params_t32_deps[params_t32_deps_count++] = _submit_deps_buf_inline167[10];
                         params_t32.set_dependencies(params_t32_deps, params_t32_deps_count);
+                        params_t32.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 33, -1, params_t32.launch_spec.block_num());
                         TaskOutputTensors task_32_outs = rt_submit_aiv_task(33, params_t32);
                         TaskId silu_tid_inline80 = task_32_outs.task_id();
                         silu_tids_inline265[n_out_inline292] = silu_tid_inline80;
@@ -1592,6 +1627,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                                 params_t33_deps[params_t33_deps_count++] = _submit_deps_buf_inline229[0];
                             params_t33.set_dependencies(params_t33_deps, params_t33_deps_count);
                             params_t33.set_allow_early_resolve(true);
+                            params_t33.priority_hint = qwen_profile_hint(qwen_hint_index++, 34, -1, -1, params_t33.launch_spec.block_num());
                             TaskOutputTensors task_33_outs = rt_submit_aic_task(34, params_t33);
                             TaskId down_tid_inline210 = task_33_outs.task_id();
                             down_tids_inline156[((n_out_inline195 * 17) + k_split_inline302)] = down_tid_inline210;
@@ -1955,6 +1991,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                 if (_submit_deps_buf_inline123[84].is_valid())
                     params_t34_deps[params_t34_deps_count++] = _submit_deps_buf_inline123[84];
                 params_t34.set_dependencies(params_t34_deps, params_t34_deps_count);
+                params_t34.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 35, -1, params_t34.launch_spec.block_num());
                 TaskOutputTensors task_34_outs = rt_submit_aiv_task(35, params_t34);
                 TaskId dcr_tid_inline58 = task_34_outs.task_id();
                 prev_out_tid[0] = dcr_tid_inline58;
@@ -1972,6 +2009,7 @@ __attribute__((visibility("default"))) void aicpu_orchestration_entry(const Chip
                 params_t35.add_output(ext_out);
                 params_t35.add_input(cur__rv_v7);
                 params_t35.add_scalar(ob0);
+                params_t35.priority_hint = qwen_profile_hint(qwen_hint_index++, -1, 36, -1, params_t35.launch_spec.block_num());
                 rt_submit_aiv_task(36, params_t35);
             }
         }

@@ -1,0 +1,2539 @@
+{
+  "status": "complete",
+  "arms": {
+    "native": {
+      "golden_passed": true,
+      "golden": {
+        "rounds": [
+          {
+            "pid": "16326",
+            "inv": 1,
+            "device_wall_us": 35770.34,
+            "effective_us": 35399.66,
+            "host_wall_us": 204057.25,
+            "orch_us": 9400.06,
+            "sched_us": 35241.34
+          }
+        ],
+        "compute_hashes": {
+          "0": "0xcb6f6f5727bb0920",
+          "1": "0x371ac171536eb400",
+          "2": "0xf8ebbb4aa728aee2",
+          "3": "0xf5cd5fcbc0fa3649",
+          "4": "0xa8bd38a6a4dd6c6",
+          "5": "0x610ac47fbe538417",
+          "6": "0xc0b10b54b38893c2",
+          "7": "0xb762246b8be38e4f",
+          "8": "0x78befbdeffba230b",
+          "9": "0x24103825dc000f5a",
+          "10": "0x24103825dc000f5a",
+          "11": "0xe971b8c08557a140",
+          "12": "0x4aa269a0731a188a",
+          "13": "0x8983a2bb69b680f8",
+          "14": "0xa7ff1f9c9237ba37",
+          "15": "0x7464693e1034f112",
+          "16": "0x7464693e1034f112",
+          "17": "0x7464693e1034f112",
+          "18": "0x7464693e1034f112",
+          "19": "0x7464693e1034f112",
+          "20": "0x546b26a9655aa434",
+          "21": "0xc72497fdea05ad0a",
+          "22": "0xc72497fdea05ad0a",
+          "23": "0xc72497fdea05ad0a",
+          "24": "0xc72497fdea05ad0a",
+          "25": "0xc72497fdea05ad0a",
+          "26": "0xc72497fdea05ad0a",
+          "27": "0xc72497fdea05ad0a",
+          "28": "0xc72497fdea05ad0a",
+          "29": "0xc72497fdea05ad0a",
+          "30": "0xc72497fdea05ad0a",
+          "31": "0xbaec4a6275932a30",
+          "32": "0xbaec4a6275932a30",
+          "33": "0x71b7e3a57efb26c7",
+          "34": "0xb640b9d28ee61f5b",
+          "35": "0xb905caa22c1419de",
+          "36": "0x347b943aec85cb2e"
+        },
+        "process_host_s": 702.6177045099903
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "medians": {
+            "device_wall_us": 35543.12,
+            "effective_us": 35147.11,
+            "host_wall_us": 36833.630000000005,
+            "orch_us": 7868.67,
+            "sched_us": 35129.7495
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "22064",
+                "inv": 1,
+                "device_wall_us": 35823.34,
+                "effective_us": 35366.68,
+                "host_wall_us": 98527.47,
+                "orch_us": 9407.08,
+                "sched_us": 35237.56
+              },
+              {
+                "pid": "22064",
+                "inv": 2,
+                "device_wall_us": 35525.3,
+                "effective_us": 35119.44,
+                "host_wall_us": 36934.07,
+                "orch_us": 8088.74,
+                "sched_us": 35103.32
+              },
+              {
+                "pid": "22064",
+                "inv": 3,
+                "device_wall_us": 35563.96,
+                "effective_us": 35159.8,
+                "host_wall_us": 36924.19,
+                "orch_us": 7899.44,
+                "sched_us": 35121.939
+              },
+              {
+                "pid": "22064",
+                "inv": 4,
+                "device_wall_us": 35480.14,
+                "effective_us": 35071.1,
+                "host_wall_us": 36815.14,
+                "orch_us": 7995.7,
+                "sched_us": 35056.76
+              },
+              {
+                "pid": "22064",
+                "inv": 5,
+                "device_wall_us": 35552.74,
+                "effective_us": 35118.4,
+                "host_wall_us": 36865.7,
+                "orch_us": 7967.159,
+                "sched_us": 35101.68
+              },
+              {
+                "pid": "22064",
+                "inv": 6,
+                "device_wall_us": 35578.22,
+                "effective_us": 35157.36,
+                "host_wall_us": 36894.96,
+                "orch_us": 7834.92,
+                "sched_us": 35140.86
+              },
+              {
+                "pid": "22064",
+                "inv": 7,
+                "device_wall_us": 35531.72,
+                "effective_us": 35142.4,
+                "host_wall_us": 37017.24,
+                "orch_us": 7813.36,
+                "sched_us": 35130.6
+              },
+              {
+                "pid": "22064",
+                "inv": 8,
+                "device_wall_us": 35540.24,
+                "effective_us": 35128.219,
+                "host_wall_us": 36815.0,
+                "orch_us": 7909.4,
+                "sched_us": 35114.1
+              },
+              {
+                "pid": "22064",
+                "inv": 9,
+                "device_wall_us": 35575.54,
+                "effective_us": 35143.639,
+                "host_wall_us": 36851.74,
+                "orch_us": 7825.419,
+                "sched_us": 35129.479
+              },
+              {
+                "pid": "22064",
+                "inv": 10,
+                "device_wall_us": 35546.08,
+                "effective_us": 35100.9,
+                "host_wall_us": 36866.57,
+                "orch_us": 7868.98,
+                "sched_us": 35083.48
+              },
+              {
+                "pid": "22064",
+                "inv": 11,
+                "device_wall_us": 35488.28,
+                "effective_us": 35144.52,
+                "host_wall_us": 36726.52,
+                "orch_us": 7868.36,
+                "sched_us": 35130.02
+              },
+              {
+                "pid": "22064",
+                "inv": 12,
+                "device_wall_us": 35536.72,
+                "effective_us": 35174.28,
+                "host_wall_us": 36821.82,
+                "orch_us": 7909.8,
+                "sched_us": 35160.72
+              },
+              {
+                "pid": "22064",
+                "inv": 13,
+                "device_wall_us": 35560.42,
+                "effective_us": 35215.66,
+                "host_wall_us": 36845.44,
+                "orch_us": 7842.94,
+                "sched_us": 35178.8
+              },
+              {
+                "pid": "22064",
+                "inv": 14,
+                "device_wall_us": 35580.92,
+                "effective_us": 35224.139,
+                "host_wall_us": 36894.38,
+                "orch_us": 7800.34,
+                "sched_us": 35197.58
+              },
+              {
+                "pid": "22064",
+                "inv": 15,
+                "device_wall_us": 35522.1,
+                "effective_us": 35152.3,
+                "host_wall_us": 36805.35,
+                "orch_us": 7838.28,
+                "sched_us": 35139.84
+              },
+              {
+                "pid": "22064",
+                "inv": 16,
+                "device_wall_us": 35560.799,
+                "effective_us": 35172.02,
+                "host_wall_us": 36902.38,
+                "orch_us": 7879.28,
+                "sched_us": 35157.42
+              },
+              {
+                "pid": "22064",
+                "inv": 17,
+                "device_wall_us": 35515.3,
+                "effective_us": 35135.38,
+                "host_wall_us": 36810.97,
+                "orch_us": 7834.42,
+                "sched_us": 35098.86
+              },
+              {
+                "pid": "22064",
+                "inv": 18,
+                "device_wall_us": 35531.62,
+                "effective_us": 35149.7,
+                "host_wall_us": 36777.38,
+                "orch_us": 7873.78,
+                "sched_us": 35124.62
+              },
+              {
+                "pid": "22064",
+                "inv": 19,
+                "device_wall_us": 35543.44,
+                "effective_us": 35100.9,
+                "host_wall_us": 36731.42,
+                "orch_us": 7816.999,
+                "sched_us": 35088.0
+              },
+              {
+                "pid": "22064",
+                "inv": 20,
+                "device_wall_us": 35542.8,
+                "effective_us": 35180.62,
+                "host_wall_us": 36808.9,
+                "orch_us": 7870.52,
+                "sched_us": 35166.18
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 64.61109197000042
+          }
+        },
+        {
+          "cycle": 2,
+          "medians": {
+            "device_wall_us": 35440.54,
+            "effective_us": 35013.479999999996,
+            "host_wall_us": 36710.805,
+            "orch_us": 7861.6095000000005,
+            "sched_us": 34993.58
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "23329",
+                "inv": 1,
+                "device_wall_us": 35670.86,
+                "effective_us": 35226.059,
+                "host_wall_us": 133131.93,
+                "orch_us": 9332.5,
+                "sched_us": 35096.6
+              },
+              {
+                "pid": "23329",
+                "inv": 2,
+                "device_wall_us": 35469.0,
+                "effective_us": 35057.86,
+                "host_wall_us": 36762.61,
+                "orch_us": 8391.199,
+                "sched_us": 35048.08
+              },
+              {
+                "pid": "23329",
+                "inv": 3,
+                "device_wall_us": 35481.76,
+                "effective_us": 35060.68,
+                "host_wall_us": 36765.21,
+                "orch_us": 8369.12,
+                "sched_us": 35047.36
+              },
+              {
+                "pid": "23329",
+                "inv": 4,
+                "device_wall_us": 35391.5,
+                "effective_us": 35044.24,
+                "host_wall_us": 36711.23,
+                "orch_us": 8370.7,
+                "sched_us": 35030.68
+              },
+              {
+                "pid": "23329",
+                "inv": 5,
+                "device_wall_us": 35430.04,
+                "effective_us": 34966.38,
+                "host_wall_us": 36718.1,
+                "orch_us": 8260.52,
+                "sched_us": 34952.24
+              },
+              {
+                "pid": "23329",
+                "inv": 6,
+                "device_wall_us": 35401.18,
+                "effective_us": 35011.68,
+                "host_wall_us": 36724.82,
+                "orch_us": 8181.34,
+                "sched_us": 34996.78
+              },
+              {
+                "pid": "23329",
+                "inv": 7,
+                "device_wall_us": 35430.68,
+                "effective_us": 35069.141,
+                "host_wall_us": 36731.82,
+                "orch_us": 8137.099,
+                "sched_us": 35054.92
+              },
+              {
+                "pid": "23329",
+                "inv": 8,
+                "device_wall_us": 35464.58,
+                "effective_us": 35015.28,
+                "host_wall_us": 36725.61,
+                "orch_us": 7878.059,
+                "sched_us": 35001.16
+              },
+              {
+                "pid": "23329",
+                "inv": 9,
+                "device_wall_us": 35416.82,
+                "effective_us": 35005.78,
+                "host_wall_us": 36682.35,
+                "orch_us": 7830.32,
+                "sched_us": 34968.7
+              },
+              {
+                "pid": "23329",
+                "inv": 10,
+                "device_wall_us": 35444.539,
+                "effective_us": 34988.58,
+                "host_wall_us": 36704.82,
+                "orch_us": 7852.48,
+                "sched_us": 34974.92
+              },
+              {
+                "pid": "23329",
+                "inv": 11,
+                "device_wall_us": 35445.14,
+                "effective_us": 34983.86,
+                "host_wall_us": 36666.14,
+                "orch_us": 7876.74,
+                "sched_us": 34971.18
+              },
+              {
+                "pid": "23329",
+                "inv": 12,
+                "device_wall_us": 35375.16,
+                "effective_us": 35029.619,
+                "host_wall_us": 36690.08,
+                "orch_us": 7820.2,
+                "sched_us": 34990.38
+              },
+              {
+                "pid": "23329",
+                "inv": 13,
+                "device_wall_us": 35417.76,
+                "effective_us": 34963.34,
+                "host_wall_us": 36713.6,
+                "orch_us": 7854.339,
+                "sched_us": 34949.4
+              },
+              {
+                "pid": "23329",
+                "inv": 14,
+                "device_wall_us": 35444.14,
+                "effective_us": 34983.64,
+                "host_wall_us": 36710.38,
+                "orch_us": 7872.219,
+                "sched_us": 34971.16
+              },
+              {
+                "pid": "23329",
+                "inv": 15,
+                "device_wall_us": 35438.94,
+                "effective_us": 35066.46,
+                "host_wall_us": 36696.69,
+                "orch_us": 7788.88,
+                "sched_us": 35053.88
+              },
+              {
+                "pid": "23329",
+                "inv": 16,
+                "device_wall_us": 35442.14,
+                "effective_us": 35057.02,
+                "host_wall_us": 36696.57,
+                "orch_us": 7809.26,
+                "sched_us": 35043.74
+              },
+              {
+                "pid": "23329",
+                "inv": 17,
+                "device_wall_us": 35444.38,
+                "effective_us": 34990.479,
+                "host_wall_us": 36737.88,
+                "orch_us": 7801.019,
+                "sched_us": 34977.439
+              },
+              {
+                "pid": "23329",
+                "inv": 18,
+                "device_wall_us": 35448.979,
+                "effective_us": 35072.3,
+                "host_wall_us": 36662.27,
+                "orch_us": 7868.88,
+                "sched_us": 35058.5
+              },
+              {
+                "pid": "23329",
+                "inv": 19,
+                "device_wall_us": 35520.6,
+                "effective_us": 35087.46,
+                "host_wall_us": 36814.14,
+                "orch_us": 7791.88,
+                "sched_us": 35072.08
+              },
+              {
+                "pid": "23329",
+                "inv": 20,
+                "device_wall_us": 35418.94,
+                "effective_us": 34987.859,
+                "host_wall_us": 36704.88,
+                "orch_us": 7817.12,
+                "sched_us": 34975.22
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 189.83733810996637
+          }
+        },
+        {
+          "cycle": 3,
+          "medians": {
+            "device_wall_us": 35516.3095,
+            "effective_us": 35108.880000000005,
+            "host_wall_us": 36812.5,
+            "orch_us": 8342.57,
+            "sched_us": 35096.04
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "23668",
+                "inv": 1,
+                "device_wall_us": 35802.0,
+                "effective_us": 35349.839,
+                "host_wall_us": 102644.24,
+                "orch_us": 9478.64,
+                "sched_us": 35207.9
+              },
+              {
+                "pid": "23668",
+                "inv": 2,
+                "device_wall_us": 35531.92,
+                "effective_us": 35122.679,
+                "host_wall_us": 36858.14,
+                "orch_us": 8502.64,
+                "sched_us": 35109.219
+              },
+              {
+                "pid": "23668",
+                "inv": 3,
+                "device_wall_us": 35510.34,
+                "effective_us": 35056.46,
+                "host_wall_us": 36782.34,
+                "orch_us": 8365.779,
+                "sched_us": 35043.74
+              },
+              {
+                "pid": "23668",
+                "inv": 4,
+                "device_wall_us": 35543.64,
+                "effective_us": 35076.6,
+                "host_wall_us": 36841.84,
+                "orch_us": 8328.24,
+                "sched_us": 35065.32
+              },
+              {
+                "pid": "23668",
+                "inv": 5,
+                "device_wall_us": 35501.18,
+                "effective_us": 35075.22,
+                "host_wall_us": 36790.92,
+                "orch_us": 8347.74,
+                "sched_us": 35062.36
+              },
+              {
+                "pid": "23668",
+                "inv": 6,
+                "device_wall_us": 35484.479,
+                "effective_us": 35155.04,
+                "host_wall_us": 36768.15,
+                "orch_us": 8328.26,
+                "sched_us": 35139.78
+              },
+              {
+                "pid": "23668",
+                "inv": 7,
+                "device_wall_us": 35446.1,
+                "effective_us": 35101.72,
+                "host_wall_us": 36625.95,
+                "orch_us": 8297.98,
+                "sched_us": 35092.1
+              },
+              {
+                "pid": "23668",
+                "inv": 8,
+                "device_wall_us": 35500.26,
+                "effective_us": 35104.64,
+                "host_wall_us": 36773.64,
+                "orch_us": 8357.14,
+                "sched_us": 35090.38
+              },
+              {
+                "pid": "23668",
+                "inv": 9,
+                "device_wall_us": 35463.04,
+                "effective_us": 35039.12,
+                "host_wall_us": 36741.2,
+                "orch_us": 8320.9,
+                "sched_us": 35025.64
+              },
+              {
+                "pid": "23668",
+                "inv": 10,
+                "device_wall_us": 35507.799,
+                "effective_us": 35113.12,
+                "host_wall_us": 36812.19,
+                "orch_us": 8331.86,
+                "sched_us": 35099.98
+              },
+              {
+                "pid": "23668",
+                "inv": 11,
+                "device_wall_us": 35582.7,
+                "effective_us": 35127.8,
+                "host_wall_us": 36820.58,
+                "orch_us": 8360.18,
+                "sched_us": 35114.7
+              },
+              {
+                "pid": "23668",
+                "inv": 12,
+                "device_wall_us": 35595.94,
+                "effective_us": 35168.721,
+                "host_wall_us": 36887.62,
+                "orch_us": 8358.139,
+                "sched_us": 35155.92
+              },
+              {
+                "pid": "23668",
+                "inv": 13,
+                "device_wall_us": 35560.94,
+                "effective_us": 35092.4,
+                "host_wall_us": 36849.43,
+                "orch_us": 8362.1,
+                "sched_us": 35079.92
+              },
+              {
+                "pid": "23668",
+                "inv": 14,
+                "device_wall_us": 35526.98,
+                "effective_us": 35116.32,
+                "host_wall_us": 36821.88,
+                "orch_us": 8359.36,
+                "sched_us": 35102.94
+              },
+              {
+                "pid": "23668",
+                "inv": 15,
+                "device_wall_us": 35516.119,
+                "effective_us": 35125.18,
+                "host_wall_us": 36812.81,
+                "orch_us": 8288.699,
+                "sched_us": 35111.94
+              },
+              {
+                "pid": "23668",
+                "inv": 16,
+                "device_wall_us": 35526.16,
+                "effective_us": 35123.46,
+                "host_wall_us": 36855.62,
+                "orch_us": 8357.6,
+                "sched_us": 35111.06
+              },
+              {
+                "pid": "23668",
+                "inv": 17,
+                "device_wall_us": 35581.1,
+                "effective_us": 35169.02,
+                "host_wall_us": 36869.34,
+                "orch_us": 8337.4,
+                "sched_us": 35154.36
+              },
+              {
+                "pid": "23668",
+                "inv": 18,
+                "device_wall_us": 35489.52,
+                "effective_us": 35061.14,
+                "host_wall_us": 36700.83,
+                "orch_us": 8313.539,
+                "sched_us": 35047.6
+              },
+              {
+                "pid": "23668",
+                "inv": 19,
+                "device_wall_us": 35519.72,
+                "effective_us": 35060.8,
+                "host_wall_us": 36804.5,
+                "orch_us": 8398.32,
+                "sched_us": 35047.44
+              },
+              {
+                "pid": "23668",
+                "inv": 20,
+                "device_wall_us": 35516.5,
+                "effective_us": 35113.639,
+                "host_wall_us": 36842.86,
+                "orch_us": 8307.719,
+                "sched_us": 35100.28
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 67.96092069998849
+          }
+        }
+      ],
+      "pooled_medians": {
+        "device_wall_us": 35512.82,
+        "effective_us": 35100.9,
+        "host_wall_us": 36797.71,
+        "orch_us": 7904.42,
+        "sched_us": 35085.740000000005
+      },
+      "measured_rounds": 54
+    },
+    "hint-off": {
+      "golden_passed": true,
+      "golden": {
+        "rounds": [
+          {
+            "pid": "19785",
+            "inv": 1,
+            "device_wall_us": 35870.22,
+            "effective_us": 35354.179,
+            "host_wall_us": 140088.84,
+            "orch_us": 9480.44,
+            "sched_us": 35215.539
+          }
+        ],
+        "compute_hashes": {
+          "0": "0xcb6f6f5727bb0920",
+          "1": "0x371ac171536eb400",
+          "2": "0xf8ebbb4aa728aee2",
+          "3": "0xf5cd5fcbc0fa3649",
+          "4": "0xa8bd38a6a4dd6c6",
+          "5": "0x610ac47fbe538417",
+          "6": "0xc0b10b54b38893c2",
+          "7": "0xb762246b8be38e4f",
+          "8": "0x78befbdeffba230b",
+          "9": "0x24103825dc000f5a",
+          "10": "0x24103825dc000f5a",
+          "11": "0xe971b8c08557a140",
+          "12": "0x4aa269a0731a188a",
+          "13": "0x8983a2bb69b680f8",
+          "14": "0xa7ff1f9c9237ba37",
+          "15": "0x7464693e1034f112",
+          "16": "0x7464693e1034f112",
+          "17": "0x7464693e1034f112",
+          "18": "0x7464693e1034f112",
+          "19": "0x7464693e1034f112",
+          "20": "0x546b26a9655aa434",
+          "21": "0xc72497fdea05ad0a",
+          "22": "0xc72497fdea05ad0a",
+          "23": "0xc72497fdea05ad0a",
+          "24": "0xc72497fdea05ad0a",
+          "25": "0xc72497fdea05ad0a",
+          "26": "0xc72497fdea05ad0a",
+          "27": "0xc72497fdea05ad0a",
+          "28": "0xc72497fdea05ad0a",
+          "29": "0xc72497fdea05ad0a",
+          "30": "0xc72497fdea05ad0a",
+          "31": "0xbaec4a6275932a30",
+          "32": "0xbaec4a6275932a30",
+          "33": "0x71b7e3a57efb26c7",
+          "34": "0xb640b9d28ee61f5b",
+          "35": "0xb905caa22c1419de",
+          "36": "0x347b943aec85cb2e"
+        },
+        "process_host_s": 472.12134652002715
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "medians": {
+            "device_wall_us": 35674.7195,
+            "effective_us": 35262.3805,
+            "host_wall_us": 36937.03,
+            "orch_us": 7984.66,
+            "sched_us": 35244.71000000001
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "22256",
+                "inv": 1,
+                "device_wall_us": 35867.02,
+                "effective_us": 35479.56,
+                "host_wall_us": 113228.44,
+                "orch_us": 9656.8,
+                "sched_us": 35331.82
+              },
+              {
+                "pid": "22256",
+                "inv": 2,
+                "device_wall_us": 35678.28,
+                "effective_us": 35296.381,
+                "host_wall_us": 37113.27,
+                "orch_us": 8129.14,
+                "sched_us": 35273.92
+              },
+              {
+                "pid": "22256",
+                "inv": 3,
+                "device_wall_us": 35680.86,
+                "effective_us": 35256.88,
+                "host_wall_us": 36990.18,
+                "orch_us": 8065.7,
+                "sched_us": 35242.12
+              },
+              {
+                "pid": "22256",
+                "inv": 4,
+                "device_wall_us": 35690.62,
+                "effective_us": 35256.279,
+                "host_wall_us": 36977.02,
+                "orch_us": 8022.079,
+                "sched_us": 35245.98
+              },
+              {
+                "pid": "22256",
+                "inv": 5,
+                "device_wall_us": 35618.1,
+                "effective_us": 35238.28,
+                "host_wall_us": 36903.23,
+                "orch_us": 8057.599,
+                "sched_us": 35224.5
+              },
+              {
+                "pid": "22256",
+                "inv": 6,
+                "device_wall_us": 35671.96,
+                "effective_us": 35321.719,
+                "host_wall_us": 36886.65,
+                "orch_us": 8232.099,
+                "sched_us": 35309.3
+              },
+              {
+                "pid": "22256",
+                "inv": 7,
+                "device_wall_us": 35588.5,
+                "effective_us": 35251.0,
+                "host_wall_us": 36902.73,
+                "orch_us": 8069.46,
+                "sched_us": 35237.2
+              },
+              {
+                "pid": "22256",
+                "inv": 8,
+                "device_wall_us": 35687.36,
+                "effective_us": 35256.0,
+                "host_wall_us": 36993.36,
+                "orch_us": 8003.919,
+                "sched_us": 35243.44
+              },
+              {
+                "pid": "22256",
+                "inv": 9,
+                "device_wall_us": 35708.82,
+                "effective_us": 35327.84,
+                "host_wall_us": 37030.24,
+                "orch_us": 7924.219,
+                "sched_us": 35312.88
+              },
+              {
+                "pid": "22256",
+                "inv": 10,
+                "device_wall_us": 35628.02,
+                "effective_us": 35211.9,
+                "host_wall_us": 36913.79,
+                "orch_us": 7956.639,
+                "sched_us": 35197.32
+              },
+              {
+                "pid": "22256",
+                "inv": 11,
+                "device_wall_us": 35698.06,
+                "effective_us": 35245.199,
+                "host_wall_us": 36926.92,
+                "orch_us": 7976.56,
+                "sched_us": 35232.26
+              },
+              {
+                "pid": "22256",
+                "inv": 12,
+                "device_wall_us": 35697.62,
+                "effective_us": 35271.4,
+                "host_wall_us": 36960.28,
+                "orch_us": 7967.159,
+                "sched_us": 35258.48
+              },
+              {
+                "pid": "22256",
+                "inv": 13,
+                "device_wall_us": 35721.299,
+                "effective_us": 35319.681,
+                "host_wall_us": 36974.82,
+                "orch_us": 8206.959,
+                "sched_us": 35306.2
+              },
+              {
+                "pid": "22256",
+                "inv": 14,
+                "device_wall_us": 35668.54,
+                "effective_us": 35322.94,
+                "host_wall_us": 36927.5,
+                "orch_us": 7992.76,
+                "sched_us": 35294.88
+              },
+              {
+                "pid": "22256",
+                "inv": 15,
+                "device_wall_us": 35654.58,
+                "effective_us": 35321.5,
+                "host_wall_us": 36946.56,
+                "orch_us": 7927.36,
+                "sched_us": 35292.36
+              },
+              {
+                "pid": "22256",
+                "inv": 16,
+                "device_wall_us": 35701.72,
+                "effective_us": 35289.28,
+                "host_wall_us": 36961.7,
+                "orch_us": 7958.04,
+                "sched_us": 35275.76
+              },
+              {
+                "pid": "22256",
+                "inv": 17,
+                "device_wall_us": 35659.66,
+                "effective_us": 35293.78,
+                "host_wall_us": 36972.87,
+                "orch_us": 8011.2,
+                "sched_us": 35280.1
+              },
+              {
+                "pid": "22256",
+                "inv": 18,
+                "device_wall_us": 35677.479,
+                "effective_us": 35267.881,
+                "host_wall_us": 36859.34,
+                "orch_us": 7966.579,
+                "sched_us": 35239.86
+              },
+              {
+                "pid": "22256",
+                "inv": 19,
+                "device_wall_us": 35637.28,
+                "effective_us": 35225.94,
+                "host_wall_us": 36926.87,
+                "orch_us": 7898.12,
+                "sched_us": 35212.06
+              },
+              {
+                "pid": "22256",
+                "inv": 20,
+                "device_wall_us": 35657.8,
+                "effective_us": 35222.58,
+                "host_wall_us": 36905.4,
+                "orch_us": 7949.259,
+                "sched_us": 35209.06
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 188.77673347003292
+          }
+        },
+        {
+          "cycle": 2,
+          "medians": {
+            "device_wall_us": 35806.71,
+            "effective_us": 35404.5505,
+            "host_wall_us": 37079.39,
+            "orch_us": 8433.650000000001,
+            "sched_us": 35367.34
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "23144",
+                "inv": 1,
+                "device_wall_us": 36045.8,
+                "effective_us": 35541.12,
+                "host_wall_us": 137033.74,
+                "orch_us": 9579.199,
+                "sched_us": 35399.14
+              },
+              {
+                "pid": "23144",
+                "inv": 2,
+                "device_wall_us": 35822.659,
+                "effective_us": 35355.44,
+                "host_wall_us": 37124.12,
+                "orch_us": 8086.98,
+                "sched_us": 35342.0
+              },
+              {
+                "pid": "23144",
+                "inv": 3,
+                "device_wall_us": 35808.92,
+                "effective_us": 35364.199,
+                "host_wall_us": 37077.34,
+                "orch_us": 8622.859,
+                "sched_us": 35349.859
+              },
+              {
+                "pid": "23144",
+                "inv": 4,
+                "device_wall_us": 35790.4,
+                "effective_us": 35445.16,
+                "host_wall_us": 37070.82,
+                "orch_us": 8456.5,
+                "sched_us": 35412.92
+              },
+              {
+                "pid": "23144",
+                "inv": 5,
+                "device_wall_us": 35756.92,
+                "effective_us": 35478.02,
+                "host_wall_us": 37027.43,
+                "orch_us": 8432.86,
+                "sched_us": 35410.06
+              },
+              {
+                "pid": "23144",
+                "inv": 6,
+                "device_wall_us": 35742.42,
+                "effective_us": 35361.521,
+                "host_wall_us": 37028.62,
+                "orch_us": 8416.86,
+                "sched_us": 35348.9
+              },
+              {
+                "pid": "23144",
+                "inv": 7,
+                "device_wall_us": 35825.16,
+                "effective_us": 35370.12,
+                "host_wall_us": 37312.09,
+                "orch_us": 8411.02,
+                "sched_us": 35356.84
+              },
+              {
+                "pid": "23144",
+                "inv": 8,
+                "device_wall_us": 35787.88,
+                "effective_us": 35418.82,
+                "host_wall_us": 37036.31,
+                "orch_us": 8430.86,
+                "sched_us": 35405.06
+              },
+              {
+                "pid": "23144",
+                "inv": 9,
+                "device_wall_us": 35817.94,
+                "effective_us": 35425.46,
+                "host_wall_us": 37077.59,
+                "orch_us": 8452.68,
+                "sched_us": 35411.159
+              },
+              {
+                "pid": "23144",
+                "inv": 10,
+                "device_wall_us": 35839.74,
+                "effective_us": 35391.2,
+                "host_wall_us": 37104.17,
+                "orch_us": 8431.66,
+                "sched_us": 35365.5
+              },
+              {
+                "pid": "23144",
+                "inv": 11,
+                "device_wall_us": 35819.2,
+                "effective_us": 35346.918,
+                "host_wall_us": 37043.12,
+                "orch_us": 8441.06,
+                "sched_us": 35333.799
+              },
+              {
+                "pid": "23144",
+                "inv": 12,
+                "device_wall_us": 35804.259,
+                "effective_us": 35441.639,
+                "host_wall_us": 37110.43,
+                "orch_us": 8395.16,
+                "sched_us": 35361.86
+              },
+              {
+                "pid": "23144",
+                "inv": 13,
+                "device_wall_us": 35861.4,
+                "effective_us": 35417.901,
+                "host_wall_us": 37149.2,
+                "orch_us": 8434.44,
+                "sched_us": 35404.04
+              },
+              {
+                "pid": "23144",
+                "inv": 14,
+                "device_wall_us": 35819.38,
+                "effective_us": 35436.16,
+                "host_wall_us": 37114.66,
+                "orch_us": 8364.32,
+                "sched_us": 35421.74
+              },
+              {
+                "pid": "23144",
+                "inv": 15,
+                "device_wall_us": 35854.0,
+                "effective_us": 35446.88,
+                "host_wall_us": 37094.74,
+                "orch_us": 8425.88,
+                "sched_us": 35434.04
+              },
+              {
+                "pid": "23144",
+                "inv": 16,
+                "device_wall_us": 35813.02,
+                "effective_us": 35383.7,
+                "host_wall_us": 37081.19,
+                "orch_us": 8441.86,
+                "sched_us": 35368.18
+              },
+              {
+                "pid": "23144",
+                "inv": 17,
+                "device_wall_us": 35764.02,
+                "effective_us": 35313.64,
+                "host_wall_us": 37047.22,
+                "orch_us": 8405.16,
+                "sched_us": 35300.72
+              },
+              {
+                "pid": "23144",
+                "inv": 18,
+                "device_wall_us": 35772.94,
+                "effective_us": 35367.64,
+                "host_wall_us": 36965.64,
+                "orch_us": 8442.42,
+                "sched_us": 35354.92
+              },
+              {
+                "pid": "23144",
+                "inv": 19,
+                "device_wall_us": 35801.04,
+                "effective_us": 35380.32,
+                "host_wall_us": 37098.25,
+                "orch_us": 8450.34,
+                "sched_us": 35366.5
+              },
+              {
+                "pid": "23144",
+                "inv": 20,
+                "device_wall_us": 35804.5,
+                "effective_us": 35421.501,
+                "host_wall_us": 37087.9,
+                "orch_us": 8443.62,
+                "sched_us": 35403.76
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 65.85930568992626
+          }
+        },
+        {
+          "cycle": 3,
+          "medians": {
+            "device_wall_us": 35621.909499999994,
+            "effective_us": 35204.7405,
+            "host_wall_us": 36899.04,
+            "orch_us": 8158.599,
+            "sched_us": 35189.11
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "23866",
+                "inv": 1,
+                "device_wall_us": 35843.32,
+                "effective_us": 35412.64,
+                "host_wall_us": 136987.13,
+                "orch_us": 9490.08,
+                "sched_us": 35276.04
+              },
+              {
+                "pid": "23866",
+                "inv": 2,
+                "device_wall_us": 35693.28,
+                "effective_us": 35288.4,
+                "host_wall_us": 37020.72,
+                "orch_us": 8517.24,
+                "sched_us": 35275.72
+              },
+              {
+                "pid": "23866",
+                "inv": 3,
+                "device_wall_us": 35684.12,
+                "effective_us": 35260.52,
+                "host_wall_us": 36967.31,
+                "orch_us": 8442.98,
+                "sched_us": 35250.48
+              },
+              {
+                "pid": "23866",
+                "inv": 4,
+                "device_wall_us": 35577.579,
+                "effective_us": 35210.88,
+                "host_wall_us": 36835.59,
+                "orch_us": 8399.34,
+                "sched_us": 35196.78
+              },
+              {
+                "pid": "23866",
+                "inv": 5,
+                "device_wall_us": 35593.5,
+                "effective_us": 35173.979,
+                "host_wall_us": 36876.47,
+                "orch_us": 8374.78,
+                "sched_us": 35160.2
+              },
+              {
+                "pid": "23866",
+                "inv": 6,
+                "device_wall_us": 35543.38,
+                "effective_us": 35183.98,
+                "host_wall_us": 36896.79,
+                "orch_us": 8429.98,
+                "sched_us": 35170.22
+              },
+              {
+                "pid": "23866",
+                "inv": 7,
+                "device_wall_us": 35582.12,
+                "effective_us": 35263.239,
+                "host_wall_us": 36805.36,
+                "orch_us": 8268.24,
+                "sched_us": 35253.479
+              },
+              {
+                "pid": "23866",
+                "inv": 8,
+                "device_wall_us": 35619.84,
+                "effective_us": 35224.12,
+                "host_wall_us": 36904.65,
+                "orch_us": 8248.68,
+                "sched_us": 35209.84
+              },
+              {
+                "pid": "23866",
+                "inv": 9,
+                "device_wall_us": 35630.5,
+                "effective_us": 35193.12,
+                "host_wall_us": 36929.79,
+                "orch_us": 8250.16,
+                "sched_us": 35179.98
+              },
+              {
+                "pid": "23866",
+                "inv": 10,
+                "device_wall_us": 35635.939,
+                "effective_us": 35224.94,
+                "host_wall_us": 36929.75,
+                "orch_us": 8185.639,
+                "sched_us": 35211.76
+              },
+              {
+                "pid": "23866",
+                "inv": 11,
+                "device_wall_us": 35586.04,
+                "effective_us": 35203.281,
+                "host_wall_us": 36838.44,
+                "orch_us": 8200.94,
+                "sched_us": 35165.92
+              },
+              {
+                "pid": "23866",
+                "inv": 12,
+                "device_wall_us": 35631.62,
+                "effective_us": 35197.0,
+                "host_wall_us": 36891.52,
+                "orch_us": 8131.559,
+                "sched_us": 35184.64
+              },
+              {
+                "pid": "23866",
+                "inv": 13,
+                "device_wall_us": 35640.06,
+                "effective_us": 35211.8,
+                "host_wall_us": 36923.15,
+                "orch_us": 7928.82,
+                "sched_us": 35199.5
+              },
+              {
+                "pid": "23866",
+                "inv": 14,
+                "device_wall_us": 35580.04,
+                "effective_us": 35127.58,
+                "host_wall_us": 36837.02,
+                "orch_us": 7931.58,
+                "sched_us": 35114.38
+              },
+              {
+                "pid": "23866",
+                "inv": 15,
+                "device_wall_us": 35662.48,
+                "effective_us": 35212.119,
+                "host_wall_us": 36926.47,
+                "orch_us": 7882.24,
+                "sched_us": 35199.439
+              },
+              {
+                "pid": "23866",
+                "inv": 16,
+                "device_wall_us": 35623.979,
+                "effective_us": 35206.2,
+                "host_wall_us": 36901.29,
+                "orch_us": 7916.9,
+                "sched_us": 35193.58
+              },
+              {
+                "pid": "23866",
+                "inv": 17,
+                "device_wall_us": 35603.88,
+                "effective_us": 35161.06,
+                "host_wall_us": 36843.4,
+                "orch_us": 7876.899,
+                "sched_us": 35147.76
+              },
+              {
+                "pid": "23866",
+                "inv": 18,
+                "device_wall_us": 35625.5,
+                "effective_us": 35184.08,
+                "host_wall_us": 36903.99,
+                "orch_us": 7927.48,
+                "sched_us": 35171.18
+              },
+              {
+                "pid": "23866",
+                "inv": 19,
+                "device_wall_us": 35659.44,
+                "effective_us": 35288.46,
+                "host_wall_us": 36910.22,
+                "orch_us": 7900.559,
+                "sched_us": 35275.92
+              },
+              {
+                "pid": "23866",
+                "inv": 20,
+                "device_wall_us": 35616.08,
+                "effective_us": 35181.82,
+                "host_wall_us": 36836.1,
+                "orch_us": 7942.44,
+                "sched_us": 35168.1
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 189.8598247100599
+          }
+        }
+      ],
+      "pooled_medians": {
+        "device_wall_us": 35679.1695,
+        "effective_us": 35269.6405,
+        "host_wall_us": 36953.42,
+        "orch_us": 8203.9495,
+        "sched_us": 35255.9795
+      },
+      "measured_rounds": 54
+    },
+    "hint-on": {
+      "golden_passed": true,
+      "golden": {
+        "rounds": [
+          {
+            "pid": "21352",
+            "inv": 1,
+            "device_wall_us": 35821.88,
+            "effective_us": 35409.319,
+            "host_wall_us": 161972.08,
+            "orch_us": 10085.179,
+            "sched_us": 35258.1
+          }
+        ],
+        "compute_hashes": {
+          "0": "0xcb6f6f5727bb0920",
+          "1": "0x371ac171536eb400",
+          "2": "0xf8ebbb4aa728aee2",
+          "3": "0xf5cd5fcbc0fa3649",
+          "4": "0xa8bd38a6a4dd6c6",
+          "5": "0x610ac47fbe538417",
+          "6": "0xc0b10b54b38893c2",
+          "7": "0xb762246b8be38e4f",
+          "8": "0x78befbdeffba230b",
+          "9": "0x24103825dc000f5a",
+          "10": "0x24103825dc000f5a",
+          "11": "0xe971b8c08557a140",
+          "12": "0x4aa269a0731a188a",
+          "13": "0x8983a2bb69b680f8",
+          "14": "0xa7ff1f9c9237ba37",
+          "15": "0x7464693e1034f112",
+          "16": "0x7464693e1034f112",
+          "17": "0x7464693e1034f112",
+          "18": "0x7464693e1034f112",
+          "19": "0x7464693e1034f112",
+          "20": "0x546b26a9655aa434",
+          "21": "0xc72497fdea05ad0a",
+          "22": "0xc72497fdea05ad0a",
+          "23": "0xc72497fdea05ad0a",
+          "24": "0xc72497fdea05ad0a",
+          "25": "0xc72497fdea05ad0a",
+          "26": "0xc72497fdea05ad0a",
+          "27": "0xc72497fdea05ad0a",
+          "28": "0xc72497fdea05ad0a",
+          "29": "0xc72497fdea05ad0a",
+          "30": "0xc72497fdea05ad0a",
+          "31": "0xbaec4a6275932a30",
+          "32": "0xbaec4a6275932a30",
+          "33": "0x71b7e3a57efb26c7",
+          "34": "0xb640b9d28ee61f5b",
+          "35": "0xb905caa22c1419de",
+          "36": "0x347b943aec85cb2e"
+        },
+        "process_host_s": 406.4721367600141
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "medians": {
+            "device_wall_us": 35820.3,
+            "effective_us": 35425.21,
+            "host_wall_us": 37102.595,
+            "orch_us": 8274.1,
+            "sched_us": 35396.96
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "22598",
+                "inv": 1,
+                "device_wall_us": 36069.44,
+                "effective_us": 35648.16,
+                "host_wall_us": 98487.32,
+                "orch_us": 10057.72,
+                "sched_us": 35495.14
+              },
+              {
+                "pid": "22598",
+                "inv": 2,
+                "device_wall_us": 35755.5,
+                "effective_us": 35394.64,
+                "host_wall_us": 37065.89,
+                "orch_us": 8394.72,
+                "sched_us": 35369.48
+              },
+              {
+                "pid": "22598",
+                "inv": 3,
+                "device_wall_us": 35826.44,
+                "effective_us": 35445.2,
+                "host_wall_us": 37121.03,
+                "orch_us": 8332.12,
+                "sched_us": 35408.56
+              },
+              {
+                "pid": "22598",
+                "inv": 4,
+                "device_wall_us": 35787.42,
+                "effective_us": 35397.299,
+                "host_wall_us": 37117.27,
+                "orch_us": 8293.82,
+                "sched_us": 35385.399
+              },
+              {
+                "pid": "22598",
+                "inv": 5,
+                "device_wall_us": 35887.34,
+                "effective_us": 35565.64,
+                "host_wall_us": 37192.96,
+                "orch_us": 8327.46,
+                "sched_us": 35488.08
+              },
+              {
+                "pid": "22598",
+                "inv": 6,
+                "device_wall_us": 35798.42,
+                "effective_us": 35321.62,
+                "host_wall_us": 37089.74,
+                "orch_us": 8249.84,
+                "sched_us": 35309.72
+              },
+              {
+                "pid": "22598",
+                "inv": 7,
+                "device_wall_us": 35818.98,
+                "effective_us": 35427.8,
+                "host_wall_us": 37205.28,
+                "orch_us": 8281.76,
+                "sched_us": 35414.14
+              },
+              {
+                "pid": "22598",
+                "inv": 8,
+                "device_wall_us": 35809.439,
+                "effective_us": 35368.199,
+                "host_wall_us": 37104.78,
+                "orch_us": 8344.76,
+                "sched_us": 35355.619
+              },
+              {
+                "pid": "22598",
+                "inv": 9,
+                "device_wall_us": 35844.8,
+                "effective_us": 35451.42,
+                "host_wall_us": 37125.0,
+                "orch_us": 8295.82,
+                "sched_us": 35437.96
+              },
+              {
+                "pid": "22598",
+                "inv": 10,
+                "device_wall_us": 35824.28,
+                "effective_us": 35541.219,
+                "host_wall_us": 37080.53,
+                "orch_us": 8219.219,
+                "sched_us": 35426.979
+              },
+              {
+                "pid": "22598",
+                "inv": 11,
+                "device_wall_us": 35785.64,
+                "effective_us": 35373.78,
+                "host_wall_us": 37054.18,
+                "orch_us": 8272.18,
+                "sched_us": 35351.64
+              },
+              {
+                "pid": "22598",
+                "inv": 12,
+                "device_wall_us": 35820.84,
+                "effective_us": 35391.0,
+                "host_wall_us": 37065.86,
+                "orch_us": 8257.62,
+                "sched_us": 35376.44
+              },
+              {
+                "pid": "22598",
+                "inv": 13,
+                "device_wall_us": 35774.4,
+                "effective_us": 35433.099,
+                "host_wall_us": 37059.5,
+                "orch_us": 8264.119,
+                "sched_us": 35395.24
+              },
+              {
+                "pid": "22598",
+                "inv": 14,
+                "device_wall_us": 35850.24,
+                "effective_us": 35445.96,
+                "host_wall_us": 37125.31,
+                "orch_us": 8282.98,
+                "sched_us": 35432.36
+              },
+              {
+                "pid": "22598",
+                "inv": 15,
+                "device_wall_us": 35842.84,
+                "effective_us": 35448.92,
+                "host_wall_us": 37100.41,
+                "orch_us": 8237.12,
+                "sched_us": 35435.7
+              },
+              {
+                "pid": "22598",
+                "inv": 16,
+                "device_wall_us": 35792.94,
+                "effective_us": 35427.28,
+                "host_wall_us": 37049.86,
+                "orch_us": 8257.58,
+                "sched_us": 35398.68
+              },
+              {
+                "pid": "22598",
+                "inv": 17,
+                "device_wall_us": 35825.32,
+                "effective_us": 35388.6,
+                "host_wall_us": 37080.87,
+                "orch_us": 8263.76,
+                "sched_us": 35375.2
+              },
+              {
+                "pid": "22598",
+                "inv": 18,
+                "device_wall_us": 35819.76,
+                "effective_us": 35406.82,
+                "host_wall_us": 37044.73,
+                "orch_us": 8276.02,
+                "sched_us": 35380.84
+              },
+              {
+                "pid": "22598",
+                "inv": 19,
+                "device_wall_us": 35857.08,
+                "effective_us": 35397.501,
+                "host_wall_us": 37131.08,
+                "orch_us": 8277.0,
+                "sched_us": 35382.56
+              },
+              {
+                "pid": "22598",
+                "inv": 20,
+                "device_wall_us": 35814.159,
+                "effective_us": 35423.14,
+                "host_wall_us": 37164.74,
+                "orch_us": 8214.74,
+                "sched_us": 35408.96
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 67.96338307997212
+          }
+        },
+        {
+          "cycle": 2,
+          "medians": {
+            "device_wall_us": 35684.130000000005,
+            "effective_us": 35281.3805,
+            "host_wall_us": 36993.225000000006,
+            "orch_us": 8243.909,
+            "sched_us": 35264.9295
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "22792",
+                "inv": 1,
+                "device_wall_us": 35884.64,
+                "effective_us": 35401.918,
+                "host_wall_us": 128457.83,
+                "orch_us": 9989.84,
+                "sched_us": 35251.659
+              },
+              {
+                "pid": "22792",
+                "inv": 2,
+                "device_wall_us": 35659.54,
+                "effective_us": 35314.059,
+                "host_wall_us": 36973.0,
+                "orch_us": 8384.94,
+                "sched_us": 35277.68
+              },
+              {
+                "pid": "22792",
+                "inv": 3,
+                "device_wall_us": 35714.7,
+                "effective_us": 35292.14,
+                "host_wall_us": 36994.37,
+                "orch_us": 8288.719,
+                "sched_us": 35278.9
+              },
+              {
+                "pid": "22792",
+                "inv": 4,
+                "device_wall_us": 35707.06,
+                "effective_us": 35275.72,
+                "host_wall_us": 37053.04,
+                "orch_us": 8255.54,
+                "sched_us": 35264.24
+              },
+              {
+                "pid": "22792",
+                "inv": 5,
+                "device_wall_us": 35671.219,
+                "effective_us": 35285.42,
+                "host_wall_us": 37119.0,
+                "orch_us": 8256.18,
+                "sched_us": 35272.34
+              },
+              {
+                "pid": "22792",
+                "inv": 6,
+                "device_wall_us": 35657.4,
+                "effective_us": 35247.801,
+                "host_wall_us": 37005.71,
+                "orch_us": 8248.9,
+                "sched_us": 35233.58
+              },
+              {
+                "pid": "22792",
+                "inv": 7,
+                "device_wall_us": 35682.48,
+                "effective_us": 35278.979,
+                "host_wall_us": 36974.22,
+                "orch_us": 8239.82,
+                "sched_us": 35265.619
+              },
+              {
+                "pid": "22792",
+                "inv": 8,
+                "device_wall_us": 35636.64,
+                "effective_us": 35288.66,
+                "host_wall_us": 36969.98,
+                "orch_us": 8244.059,
+                "sched_us": 35233.76
+              },
+              {
+                "pid": "22792",
+                "inv": 9,
+                "device_wall_us": 35728.6,
+                "effective_us": 35281.801,
+                "host_wall_us": 37025.48,
+                "orch_us": 8235.199,
+                "sched_us": 35268.58
+              },
+              {
+                "pid": "22792",
+                "inv": 10,
+                "device_wall_us": 35630.799,
+                "effective_us": 35257.52,
+                "host_wall_us": 36928.19,
+                "orch_us": 8274.22,
+                "sched_us": 35221.5
+              },
+              {
+                "pid": "22792",
+                "inv": 11,
+                "device_wall_us": 35690.3,
+                "effective_us": 35242.56,
+                "host_wall_us": 36966.71,
+                "orch_us": 8268.44,
+                "sched_us": 35228.52
+              },
+              {
+                "pid": "22792",
+                "inv": 12,
+                "device_wall_us": 35658.34,
+                "effective_us": 35280.96,
+                "host_wall_us": 36903.8,
+                "orch_us": 8226.68,
+                "sched_us": 35270.16
+              },
+              {
+                "pid": "22792",
+                "inv": 13,
+                "device_wall_us": 35574.08,
+                "effective_us": 35382.699,
+                "host_wall_us": 36933.32,
+                "orch_us": 8202.02,
+                "sched_us": 35297.9
+              },
+              {
+                "pid": "22792",
+                "inv": 14,
+                "device_wall_us": 35707.56,
+                "effective_us": 35269.76,
+                "host_wall_us": 37153.73,
+                "orch_us": 8231.219,
+                "sched_us": 35256.34
+              },
+              {
+                "pid": "22792",
+                "inv": 15,
+                "device_wall_us": 35685.78,
+                "effective_us": 35295.339,
+                "host_wall_us": 37065.34,
+                "orch_us": 8232.46,
+                "sched_us": 35260.24
+              },
+              {
+                "pid": "22792",
+                "inv": 16,
+                "device_wall_us": 35686.7,
+                "effective_us": 35243.6,
+                "host_wall_us": 36992.08,
+                "orch_us": 8220.8,
+                "sched_us": 35230.82
+              },
+              {
+                "pid": "22792",
+                "inv": 17,
+                "device_wall_us": 35658.1,
+                "effective_us": 35324.62,
+                "host_wall_us": 36939.2,
+                "orch_us": 8243.759,
+                "sched_us": 35288.82
+              },
+              {
+                "pid": "22792",
+                "inv": 18,
+                "device_wall_us": 35653.74,
+                "effective_us": 35255.679,
+                "host_wall_us": 36901.72,
+                "orch_us": 8301.32,
+                "sched_us": 35243.16
+              },
+              {
+                "pid": "22792",
+                "inv": 19,
+                "device_wall_us": 35732.5,
+                "effective_us": 35336.261,
+                "host_wall_us": 37022.3,
+                "orch_us": 8279.419,
+                "sched_us": 35321.54
+              },
+              {
+                "pid": "22792",
+                "inv": 20,
+                "device_wall_us": 35708.22,
+                "effective_us": 35302.26,
+                "host_wall_us": 37027.49,
+                "orch_us": 8209.92,
+                "sched_us": 35287.1
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 186.77694235008676
+          }
+        },
+        {
+          "cycle": 3,
+          "medians": {
+            "device_wall_us": 36002.55,
+            "effective_us": 35599.72,
+            "host_wall_us": 37292.354999999996,
+            "orch_us": 8264.71,
+            "sched_us": 35583.28999999999
+          },
+          "metrics": {
+            "rounds": [
+              {
+                "pid": "24208",
+                "inv": 1,
+                "device_wall_us": 36210.399,
+                "effective_us": 35794.98,
+                "host_wall_us": 143400.11,
+                "orch_us": 10055.38,
+                "sched_us": 35646.56
+              },
+              {
+                "pid": "24208",
+                "inv": 2,
+                "device_wall_us": 36009.38,
+                "effective_us": 35614.56,
+                "host_wall_us": 37410.08,
+                "orch_us": 8497.8,
+                "sched_us": 35600.62
+              },
+              {
+                "pid": "24208",
+                "inv": 3,
+                "device_wall_us": 35931.86,
+                "effective_us": 35560.22,
+                "host_wall_us": 37340.73,
+                "orch_us": 8317.939,
+                "sched_us": 35546.86
+              },
+              {
+                "pid": "24208",
+                "inv": 4,
+                "device_wall_us": 36015.06,
+                "effective_us": 35655.18,
+                "host_wall_us": 37313.01,
+                "orch_us": 8264.5,
+                "sched_us": 35644.34
+              },
+              {
+                "pid": "24208",
+                "inv": 5,
+                "device_wall_us": 35979.92,
+                "effective_us": 35541.999,
+                "host_wall_us": 37311.3,
+                "orch_us": 8267.82,
+                "sched_us": 35529.0
+              },
+              {
+                "pid": "24208",
+                "inv": 6,
+                "device_wall_us": 35942.78,
+                "effective_us": 35657.441,
+                "host_wall_us": 37234.95,
+                "orch_us": 8253.48,
+                "sched_us": 35584.24
+              },
+              {
+                "pid": "24208",
+                "inv": 7,
+                "device_wall_us": 35978.18,
+                "effective_us": 35556.8,
+                "host_wall_us": 37363.19,
+                "orch_us": 8269.1,
+                "sched_us": 35543.0
+              },
+              {
+                "pid": "24208",
+                "inv": 8,
+                "device_wall_us": 36053.08,
+                "effective_us": 35606.039,
+                "host_wall_us": 37388.91,
+                "orch_us": 8291.02,
+                "sched_us": 35592.04
+              },
+              {
+                "pid": "24208",
+                "inv": 9,
+                "device_wall_us": 36014.039,
+                "effective_us": 35564.419,
+                "host_wall_us": 37297.31,
+                "orch_us": 8264.92,
+                "sched_us": 35551.939
+              },
+              {
+                "pid": "24208",
+                "inv": 10,
+                "device_wall_us": 35969.78,
+                "effective_us": 35625.341,
+                "host_wall_us": 37233.23,
+                "orch_us": 8171.18,
+                "sched_us": 35609.7
+              },
+              {
+                "pid": "24208",
+                "inv": 11,
+                "device_wall_us": 35949.759,
+                "effective_us": 35621.2,
+                "host_wall_us": 37191.43,
+                "orch_us": 8214.799,
+                "sched_us": 35584.6
+              },
+              {
+                "pid": "24208",
+                "inv": 12,
+                "device_wall_us": 36018.56,
+                "effective_us": 35597.22,
+                "host_wall_us": 37328.8,
+                "orch_us": 8273.259,
+                "sched_us": 35582.34
+              },
+              {
+                "pid": "24208",
+                "inv": 13,
+                "device_wall_us": 35969.02,
+                "effective_us": 35582.88,
+                "host_wall_us": 37240.56,
+                "orch_us": 8216.76,
+                "sched_us": 35567.64
+              },
+              {
+                "pid": "24208",
+                "inv": 14,
+                "device_wall_us": 35964.22,
+                "effective_us": 35602.22,
+                "host_wall_us": 37251.68,
+                "orch_us": 8242.12,
+                "sched_us": 35589.38
+              },
+              {
+                "pid": "24208",
+                "inv": 15,
+                "device_wall_us": 36031.28,
+                "effective_us": 35619.54,
+                "host_wall_us": 37298.27,
+                "orch_us": 8208.099,
+                "sched_us": 35606.86
+              },
+              {
+                "pid": "24208",
+                "inv": 16,
+                "device_wall_us": 36018.0,
+                "effective_us": 35585.18,
+                "host_wall_us": 37293.24,
+                "orch_us": 8305.44,
+                "sched_us": 35571.28
+              },
+              {
+                "pid": "24208",
+                "inv": 17,
+                "device_wall_us": 36005.5,
+                "effective_us": 35579.66,
+                "host_wall_us": 37280.16,
+                "orch_us": 8221.3,
+                "sched_us": 35564.9
+              },
+              {
+                "pid": "24208",
+                "inv": 18,
+                "device_wall_us": 35999.6,
+                "effective_us": 35567.939,
+                "host_wall_us": 37246.25,
+                "orch_us": 8267.879,
+                "sched_us": 35554.479
+              },
+              {
+                "pid": "24208",
+                "inv": 19,
+                "device_wall_us": 36019.58,
+                "effective_us": 35622.84,
+                "host_wall_us": 37291.47,
+                "orch_us": 8268.26,
+                "sched_us": 35608.939
+              },
+              {
+                "pid": "24208",
+                "inv": 20,
+                "device_wall_us": 36035.619,
+                "effective_us": 35666.599,
+                "host_wall_us": 37287.64,
+                "orch_us": 8213.34,
+                "sched_us": 35653.5
+              }
+            ],
+            "compute_hashes": {
+              "0": "0xcb6f6f5727bb0920",
+              "1": "0x371ac171536eb400",
+              "2": "0xf8ebbb4aa728aee2",
+              "3": "0xf5cd5fcbc0fa3649",
+              "4": "0xa8bd38a6a4dd6c6",
+              "5": "0x610ac47fbe538417",
+              "6": "0xc0b10b54b38893c2",
+              "7": "0xb762246b8be38e4f",
+              "8": "0x78befbdeffba230b",
+              "9": "0x24103825dc000f5a",
+              "10": "0x24103825dc000f5a",
+              "11": "0xe971b8c08557a140",
+              "12": "0x4aa269a0731a188a",
+              "13": "0x8983a2bb69b680f8",
+              "14": "0xa7ff1f9c9237ba37",
+              "15": "0x7464693e1034f112",
+              "16": "0x7464693e1034f112",
+              "17": "0x7464693e1034f112",
+              "18": "0x7464693e1034f112",
+              "19": "0x7464693e1034f112",
+              "20": "0x546b26a9655aa434",
+              "21": "0xc72497fdea05ad0a",
+              "22": "0xc72497fdea05ad0a",
+              "23": "0xc72497fdea05ad0a",
+              "24": "0xc72497fdea05ad0a",
+              "25": "0xc72497fdea05ad0a",
+              "26": "0xc72497fdea05ad0a",
+              "27": "0xc72497fdea05ad0a",
+              "28": "0xc72497fdea05ad0a",
+              "29": "0xc72497fdea05ad0a",
+              "30": "0xc72497fdea05ad0a",
+              "31": "0xbaec4a6275932a30",
+              "32": "0xbaec4a6275932a30",
+              "33": "0x71b7e3a57efb26c7",
+              "34": "0xb640b9d28ee61f5b",
+              "35": "0xb905caa22c1419de",
+              "36": "0x347b943aec85cb2e"
+            },
+            "process_host_s": 68.96236304997001
+          }
+        }
+      ],
+      "pooled_medians": {
+        "device_wall_us": 35820.3,
+        "effective_us": 35425.21,
+        "host_wall_us": 37118.134999999995,
+        "orch_us": 8260.69,
+        "sched_us": 35396.96
+      },
+      "measured_rounds": 54
+    }
+  },
+  "paired": {
+    "hint-off minus native": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "delta_us": {
+            "device_wall_us": 131.59949999999662,
+            "effective_us": 115.27049999999872,
+            "host_wall_us": 103.39999999999418,
+            "orch_us": 115.98999999999978,
+            "sched_us": 114.96050000000832
+          },
+          "device_wall_delta_percent": 0.37025308976814664
+        },
+        {
+          "cycle": 2,
+          "delta_us": {
+            "device_wall_us": 366.16999999999825,
+            "effective_us": 391.07050000000163,
+            "host_wall_us": 368.5849999999991,
+            "orch_us": 572.040500000001,
+            "sched_us": 373.75999999999476
+          },
+          "device_wall_delta_percent": 1.0331953181300202
+        },
+        {
+          "cycle": 3,
+          "delta_us": {
+            "device_wall_us": 105.59999999999127,
+            "effective_us": 95.86049999999523,
+            "host_wall_us": 86.54000000000087,
+            "orch_us": -183.97099999999955,
+            "sched_us": 93.06999999999971
+          },
+          "device_wall_delta_percent": 0.2973281894617763
+        }
+      ],
+      "median_cycle_delta_us": {
+        "device_wall_us": 131.59949999999662,
+        "effective_us": 115.27049999999872,
+        "host_wall_us": 103.39999999999418,
+        "orch_us": 115.98999999999978,
+        "sched_us": 114.96050000000832
+      },
+      "median_cycle_device_wall_delta_percent": 0.37025308976814664
+    },
+    "hint-on minus native": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "delta_us": {
+            "device_wall_us": 277.1800000000003,
+            "effective_us": 278.09999999999854,
+            "host_wall_us": 268.9649999999965,
+            "orch_us": 405.4300000000003,
+            "sched_us": 267.21050000000105
+          },
+          "device_wall_delta_percent": 0.7798414995644709
+        },
+        {
+          "cycle": 2,
+          "delta_us": {
+            "device_wall_us": 243.59000000000378,
+            "effective_us": 267.9005000000034,
+            "host_wall_us": 282.42000000000553,
+            "orch_us": 382.29949999999917,
+            "sched_us": 271.3494999999966
+          },
+          "device_wall_delta_percent": 0.687320227062016
+        },
+        {
+          "cycle": 3,
+          "delta_us": {
+            "device_wall_us": 486.2404999999999,
+            "effective_us": 490.8399999999965,
+            "host_wall_us": 479.8549999999959,
+            "orch_us": -77.86000000000058,
+            "sched_us": 487.2499999999927
+          },
+          "device_wall_delta_percent": 1.3690625710985005
+        }
+      ],
+      "median_cycle_delta_us": {
+        "device_wall_us": 277.1800000000003,
+        "effective_us": 278.09999999999854,
+        "host_wall_us": 282.42000000000553,
+        "orch_us": 382.29949999999917,
+        "sched_us": 271.3494999999966
+      },
+      "median_cycle_device_wall_delta_percent": 0.7798414995644709
+    },
+    "hint-on minus hint-off": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "delta_us": {
+            "device_wall_us": 145.58050000000367,
+            "effective_us": 162.82949999999983,
+            "host_wall_us": 165.56500000000233,
+            "orch_us": 289.4400000000005,
+            "sched_us": 152.24999999999272
+          },
+          "device_wall_delta_percent": 0.40807749027993445
+        },
+        {
+          "cycle": 2,
+          "delta_us": {
+            "device_wall_us": -122.57999999999447,
+            "effective_us": -123.16999999999825,
+            "host_wall_us": -86.1649999999936,
+            "orch_us": -189.7410000000018,
+            "sched_us": -102.41049999999814
+          },
+          "device_wall_delta_percent": -0.3423380701549905
+        },
+        {
+          "cycle": 3,
+          "delta_us": {
+            "device_wall_us": 380.6405000000086,
+            "effective_us": 394.9795000000013,
+            "host_wall_us": 393.31499999999505,
+            "orch_us": 106.11099999999897,
+            "sched_us": 394.179999999993
+          },
+          "device_wall_delta_percent": 1.0685572596831339
+        }
+      ],
+      "median_cycle_delta_us": {
+        "device_wall_us": 145.58050000000367,
+        "effective_us": 162.82949999999983,
+        "host_wall_us": 165.56500000000233,
+        "orch_us": 106.11099999999897,
+        "sched_us": 152.24999999999272
+      },
+      "median_cycle_device_wall_delta_percent": 0.40807749027993445
+    }
+  },
+  "activation": {
+    "sequence_mapping_exact": true,
+    "dependency_and_retention_edges_equal": true,
+    "component_counts_correct": true,
+    "percore_nonoverlap": true,
+    "scheduler_records_lost": 0,
+    "compute_tasks": 10604,
+    "hinted_claimed_tasks": 10564,
+    "coverage_fraction": 0.99622783855149,
+    "eligible_hint_coverage_fraction": 1.0,
+    "injection_mapping_fraction": 1.0,
+    "fallback_fraction": 0.0,
+    "unique_promoted_tasks": 49,
+    "sync_start_tasks": 40,
+    "sync_start_claims_via_drain_without_I1_log": 40,
+    "fallback_tasks": 0,
+    "promotion_count": 51,
+    "selection_claim_matches": 51,
+    "selection_first_block_matches": 20,
+    "claim_ranges_tile_blocks": true
+  },
+  "compute_hashes": {
+    "0": "0xcb6f6f5727bb0920",
+    "1": "0x371ac171536eb400",
+    "2": "0xf8ebbb4aa728aee2",
+    "3": "0xf5cd5fcbc0fa3649",
+    "4": "0xa8bd38a6a4dd6c6",
+    "5": "0x610ac47fbe538417",
+    "6": "0xc0b10b54b38893c2",
+    "7": "0xb762246b8be38e4f",
+    "8": "0x78befbdeffba230b",
+    "9": "0x24103825dc000f5a",
+    "10": "0x24103825dc000f5a",
+    "11": "0xe971b8c08557a140",
+    "12": "0x4aa269a0731a188a",
+    "13": "0x8983a2bb69b680f8",
+    "14": "0xa7ff1f9c9237ba37",
+    "15": "0x7464693e1034f112",
+    "16": "0x7464693e1034f112",
+    "17": "0x7464693e1034f112",
+    "18": "0x7464693e1034f112",
+    "19": "0x7464693e1034f112",
+    "20": "0x546b26a9655aa434",
+    "21": "0xc72497fdea05ad0a",
+    "22": "0xc72497fdea05ad0a",
+    "23": "0xc72497fdea05ad0a",
+    "24": "0xc72497fdea05ad0a",
+    "25": "0xc72497fdea05ad0a",
+    "26": "0xc72497fdea05ad0a",
+    "27": "0xc72497fdea05ad0a",
+    "28": "0xc72497fdea05ad0a",
+    "29": "0xc72497fdea05ad0a",
+    "30": "0xc72497fdea05ad0a",
+    "31": "0xbaec4a6275932a30",
+    "32": "0xbaec4a6275932a30",
+    "33": "0x71b7e3a57efb26c7",
+    "34": "0xb640b9d28ee61f5b",
+    "35": "0xb905caa22c1419de",
+    "36": "0x347b943aec85cb2e"
+  },
+  "protocol": {
+    "cycles": 3,
+    "rounds": 20,
+    "warmup": 2,
+    "measured": 18,
+    "order": [
+      [
+        "native",
+        "hint-off",
+        "hint-on"
+      ],
+      [
+        "hint-on",
+        "hint-off",
+        "native"
+      ],
+      [
+        "native",
+        "hint-off",
+        "hint-on"
+      ]
+    ],
+    "reason": "Retain the requested --rounds 20 command; all eighteen post-warmup rounds are used, exceeding ten measurements per arm/cycle. No round selection by speed."
+  },
+  "limitations": [
+    "Unlocked sequential execution because task-submit is unavailable.",
+    "Tail intervals bound quantization around minimum-service empirical profile predictions; they are not certified worst-case runtime bounds.",
+    "Level-1 captures have execution start/finish records but no per-task ready timestamps; service uses execution spans, never ready-to-dispatch queueing.",
+    "The fixed harvested workload is batch16/seq3500/40 layers/seed1234. No general compiler proof or closed-chain guarantee is claimed.",
+    "Early promotions are disabled because predecessor_delay is unknown (255); sync-start scheduling is unchanged and skipped by selection.",
+    "Three cycles are a first result, not a statistically established long-run speedup.",
+    "The on-minus-off comparison includes both hint injection and ranking costs; it does not isolate table lookup from queue reordering."
+  ]
+}

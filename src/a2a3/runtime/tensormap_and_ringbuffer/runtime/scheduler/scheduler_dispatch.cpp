@@ -590,9 +590,12 @@ void SchedulerContext::dispatch_shape(
 #if SIMPLER_DFX
             if (chip_swimlane_level_ >= ChipSwimlaneLevel::SCHED_PHASES) {
                 LOG_INFO(
-                    "[I1_CLAIM] path=ready phase=%s task=0x%" PRIx64 " start=%d count=%d total=%d",
+                    "[I1_CLAIM] path=ready phase=%s task=0x%" PRIx64
+                    " start=%d count=%d total=%d tail_lower=%u tail_upper=%u domain=%u mask=%u",
                     is_pending ? "pending" : "idle", TaskId::to_uint64(slot_state->task->task_id), start, claim,
-                    slot_state->logical_block_num
+                    slot_state->logical_block_num, slot_state->payload->priority_hint.tail_lower,
+                    slot_state->payload->priority_hint.tail_upper, slot_state->payload->priority_hint.domain,
+                    slot_state->active_mask.raw()
                 );
             }
 #endif
@@ -924,8 +927,11 @@ int32_t SchedulerContext::early_dispatch_shape(
 #if SIMPLER_DFX
         if (chip_swimlane_level_ >= ChipSwimlaneLevel::SCHED_PHASES) {
             LOG_INFO(
-                "[I1_CLAIM] path=early phase=%s task=0x%" PRIx64 " start=%d count=%d total=%d",
-                is_idle ? "idle" : "pending", TaskId::to_uint64(c->task->task_id), start, claim, c->logical_block_num
+                "[I1_CLAIM] path=early phase=%s task=0x%" PRIx64
+                " start=%d count=%d total=%d tail_lower=%u tail_upper=%u domain=%u mask=%u",
+                is_idle ? "idle" : "pending", TaskId::to_uint64(c->task->task_id), start, claim, c->logical_block_num,
+                c->payload->priority_hint.tail_lower, c->payload->priority_hint.tail_upper,
+                c->payload->priority_hint.domain, c->active_mask.raw()
             );
         }
 #endif

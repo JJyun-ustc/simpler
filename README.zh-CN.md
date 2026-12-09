@@ -6,6 +6,12 @@
 
 面向 Ascend 设备的模块化运行时，用于构建和执行任务依赖图，协调 AICPU 与 AICore 执行。三个独立编译的程序（Host `.so`、AICPU `.so`、AICore `.o`）通过清晰定义的 API 协同工作。
 
+## i5 Qwen decode 实验
+
+本次 profile-tail 实验标记为 **i5**。三组配对实验相对 native Shared 无收益，
+配对 device wall 中位变化为 +0.780%；完整 golden、hash 和激活验证均通过。
+见[实验报告与复现证据](results/i5-qwen-fast-20261209-card5/README.zh-CN.md)。
+
 ## simpler 在技术栈中的位置
 
 simpler 是 [hw-native-sys](https://github.com/hw-native-sys) 技术栈中的一层。下图中的仓库从左到右依次依赖：

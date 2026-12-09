@@ -1,0 +1,290 @@
+[
+  {
+    "params": "params_t0",
+    "kernels": [
+      -1,
+      0,
+      -1
+    ]
+  },
+  {
+    "params": "params_t1",
+    "kernels": [
+      -1,
+      1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t2",
+    "kernels": [
+      -1,
+      2,
+      -1
+    ]
+  },
+  {
+    "params": "params_t3",
+    "kernels": [
+      -1,
+      3,
+      -1
+    ]
+  },
+  {
+    "params": "params_t4",
+    "kernels": [
+      -1,
+      4,
+      -1
+    ]
+  },
+  {
+    "params": "params_t5",
+    "kernels": [
+      -1,
+      5,
+      -1
+    ]
+  },
+  {
+    "params": "params_t6",
+    "kernels": [
+      6,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t7",
+    "kernels": [
+      -1,
+      7,
+      -1
+    ]
+  },
+  {
+    "params": "params_t8",
+    "kernels": [
+      -1,
+      8,
+      -1
+    ]
+  },
+  {
+    "params": "params_t9",
+    "kernels": [
+      9,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t10",
+    "kernels": [
+      10,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t11",
+    "kernels": [
+      11,
+      12,
+      12
+    ]
+  },
+  {
+    "params": "params_t12",
+    "kernels": [
+      13,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t13",
+    "kernels": [
+      14,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t14",
+    "kernels": [
+      -1,
+      15,
+      -1
+    ]
+  },
+  {
+    "params": "params_t15",
+    "kernels": [
+      -1,
+      16,
+      -1
+    ]
+  },
+  {
+    "params": "params_t16",
+    "kernels": [
+      -1,
+      17,
+      -1
+    ]
+  },
+  {
+    "params": "params_t17",
+    "kernels": [
+      -1,
+      18,
+      -1
+    ]
+  },
+  {
+    "params": "params_t18",
+    "kernels": [
+      -1,
+      19,
+      -1
+    ]
+  },
+  {
+    "params": "params_t19",
+    "kernels": [
+      -1,
+      20,
+      -1
+    ]
+  },
+  {
+    "params": "params_t20",
+    "kernels": [
+      21,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t21",
+    "kernels": [
+      22,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t22",
+    "kernels": [
+      23,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t23",
+    "kernels": [
+      24,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t24",
+    "kernels": [
+      25,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t25",
+    "kernels": [
+      26,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t26",
+    "kernels": [
+      27,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t27",
+    "kernels": [
+      28,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t28",
+    "kernels": [
+      29,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t29",
+    "kernels": [
+      30,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t30",
+    "kernels": [
+      31,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t31",
+    "kernels": [
+      32,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t32",
+    "kernels": [
+      -1,
+      33,
+      -1
+    ]
+  },
+  {
+    "params": "params_t33",
+    "kernels": [
+      34,
+      -1,
+      -1
+    ]
+  },
+  {
+    "params": "params_t34",
+    "kernels": [
+      -1,
+      35,
+      -1
+    ]
+  },
+  {
+    "params": "params_t35",
+    "kernels": [
+      -1,
+      36,
+      -1
+    ]
+  }
+]

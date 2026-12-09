@@ -1,10 +1,17 @@
 # simpler — Simple Runtime
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [Simplified Chinese](README.zh-CN.md)
 
 **Make writing runtime simpler.**
 
 Modular runtime for building and executing task dependency graphs on Ascend devices with coordinated AICPU and AICore execution. Three independently compiled programs (Host `.so`, AICPU `.so`, AICore `.o`) work together through clearly defined APIs.
+
+## i5 Qwen decode experiment
+
+The profile-tail experiment is published as **i5**. Three paired cycles show
+no benefit against native Shared (+0.780% paired device-wall median), with
+full golden/hash and activation validation. See the
+[results and reproduction evidence](results/i5-qwen-fast-20261209-card5/README.md).
 
 ## Where simpler sits in the stack
 

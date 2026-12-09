@@ -1,5 +1,13 @@
-// Copyright (c) PyPTO Contributors.
-// Licensed under the CANN Open Software License Agreement Version 2.0.
+/*
+ * Copyright (c) PyPTO Contributors.
+ * This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+ * CANN Open Software License Agreement Version 2.0 (the "License").
+ * Please refer to the License for details. You may not use this file except in compliance with the License.
+ * THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+ * INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+ * See LICENSE in the root of the software repository for the full text of the License.
+ * -----------------------------------------------------------------------------------------------------------
+ */
 #pragma once
 #include <cstdint>
 
@@ -39,7 +47,7 @@ inline int select_core_priority(
         total_remaining += v.remaining;
     }
     if (candidate_count < 2 || total_remaining <= capacity) return 0;
-    const int parallelism = reference_parallelism > 0 ? reference_parallelism : capacity;
+    (void)reference_parallelism;  // Tail-only ranking is independent of remaining own-service waves.
     uint32_t upper_prefix = 0;
     uint32_t best_lower = 0;
     int32_t oldest = c[0].ordinal;
@@ -47,11 +55,10 @@ inline int select_core_priority(
     int best = 0;
     for (int i = 0; i < candidate_count; ++i) {
         const auto &v = c[i];
-        const uint32_t waves = (static_cast<uint32_t>(v.remaining) + parallelism - 1) / parallelism;
-        const uint32_t lower = v.hint.tail_lower + waves * v.hint.block_lower;
-        const uint32_t upper = v.hint.tail_upper + waves * v.hint.block_upper;
+        const uint32_t lower = v.hint.tail_lower;
+        const uint32_t upper = v.hint.tail_upper;
         const int64_t forward = static_cast<int64_t>(v.ordinal) - oldest;
-        if (i > 0 && lower > upper_prefix + 1 && lower > best_lower && forward <= 32 &&
+        if (i > 0 && upper_prefix != 0xFFFF && lower > upper_prefix + 1 && lower > best_lower && forward <= 32 &&
             (!early || v.hint.predecessor_delay <= minimum_delay)) {
             best = i;
             best_lower = lower;
